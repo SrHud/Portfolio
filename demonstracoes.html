@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9faf7">
-  <meta name="description" content="Simule a carteira de cripto e o orçamento mensal do Financial App, compare propostas do Specta e experimente o reenvio de notas fiscais do ForFlip Agents.">
+  <meta name="description" content="Explore o orçamento mensal e a carteira de investimentos do Financial App, compare propostas do Specta e experimente o reenvio de notas fiscais do ForFlip Agents.">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="canonical" href="https://srhud.github.io/Portfolio/demonstracoes.html">
   <meta property="og:type" content="website">
@@ -38,13 +38,13 @@
       <h1 id="titulo">Demons&shy;tra&shy;ções</h1>
       <div class="lab-guide"><p>Escolha um cenário e experimente. As simulações usam dados fictícios e rodam no seu navegador.</p></div>
       <nav class="lab-links" aria-label="Escolher demonstração">
-        <a href="#carteira-cripto">
-          <img src="./assets/financial-investimentos-640.webp" width="640" height="320" alt="">
-          <span class="lab-link-label"><small>Financial App</small><strong>Carteira de cripto</strong></span>
-        </a>
         <a href="#orcamento-mensal">
           <img src="./assets/financial-categorias-640.webp" width="640" height="320" alt="">
           <span class="lab-link-label"><small>Financial App</small><strong>Orçamento mensal</strong></span>
+        </a>
+        <a href="#carteira-cripto">
+          <img src="./assets/financial-investimentos-640.webp" width="640" height="320" alt="">
+          <span class="lab-link-label"><small>Financial App</small><strong>Carteira de investimentos</strong></span>
         </a>
         <a href="#orcamento">
           <img src="./assets/specta-materiais-render-640.webp" width="640" height="320" alt="">
@@ -57,58 +57,11 @@
       </nav>
     </section>
     <noscript><p class="js-note">Ative o JavaScript para alterar as simulações. Os exemplos iniciais e os links dos projetos continuam disponíveis.</p></noscript>
-    <section class="finance-lab" id="carteira-cripto" aria-labelledby="titulo-carteira-cripto">
-      <header class="fin-copy">
-        <p class="fin-eyebrow">Financial App · Investimentos</p>
-        <h2 id="titulo-carteira-cripto">Quanto vale meio ether?</h2>
-        <p>Uma compra de 0,5 ETH a US$ 1.600 por unidade custou US$ 800. Mude a cotação fictícia do ether e o câmbio para ver quanto esse lote vale em cada moeda.</p>
-        <a class="return-link" href="./#financial-app">Conhecer o Financial App</a>
-      </header>
-      <div class="fin-surface eth-panel">
-        <fieldset id="eth-controles" class="eth-fields" disabled>
-          <legend class="eth-sr">Simular a posição de 0,5 ETH</legend>
-          <div class="eth-head">
-            <div class="fin-result eth-result">
-              <span>Valor da posição</span>
-              <strong id="eth-valor">R$ 5.000,00</strong>
-            </div>
-            <fieldset class="eth-unit">
-              <legend class="eth-sr">Moeda de exibição</legend>
-              <label><input type="radio" name="eth-moeda" id="eth-brl" value="BRL" checked><span>Real</span></label>
-              <label><input type="radio" name="eth-moeda" id="eth-usd" value="USD"><span>Dólar</span></label>
-            </fieldset>
-          </div>
-          <p class="eth-delta" data-direcao="ganho" id="eth-resultado">Ganho de R$ 1.000,00 (+25%)</p>
-          <dl class="eth-chart" aria-label="Comparação entre o custo da compra e o valor atual do lote">
-            <div><dt>Custo de compra</dt><dd id="eth-custo">R$ 4.000,00</dd><dd class="eth-track" aria-hidden="true"><span id="eth-barra-custo" style="width:80%"></span></dd></div>
-            <div><dt>Valor da posição</dt><dd id="eth-valor-barra">R$ 5.000,00</dd><dd class="eth-track" aria-hidden="true"><span id="eth-barra-valor" style="width:100%"></span></dd></div>
-          </dl>
-          <div class="fin-control-grid eth-inputs">
-            <label class="fin-control eth-control" for="eth-preco">
-              <span>Preço de 1 ETH</span><strong id="eth-preco-lido" aria-hidden="true">US$ 2.000,00</strong>
-              <input type="range" id="eth-preco" min="800" max="3200" step="100" value="2000" aria-label="Preço de 1 ETH em dólares" aria-valuetext="2.000 dólares por ether">
-              <span class="eth-ends" aria-hidden="true"><span>US$ 800</span><span>US$ 3.200</span></span>
-            </label>
-            <label class="fin-control eth-control" for="eth-cambio">
-              <span>Câmbio de US$ 1</span><strong id="eth-cambio-lido" aria-hidden="true">R$ 5,00</strong>
-              <input type="range" id="eth-cambio" min="4" max="6.5" step="0.25" value="5" aria-label="Câmbio de um dólar em reais" aria-valuetext="5 reais por dólar">
-              <span class="eth-ends" aria-hidden="true"><span>R$ 4,00</span><span>R$ 6,50</span></span>
-            </label>
-          </div>
-          <div class="fin-actions">
-            <button id="eth-equilibrio" type="button">Testar ponto de equilíbrio</button>
-            <button id="eth-restaurar" type="button">Restaurar exemplo</button>
-          </div>
-        </fieldset>
-        <span class="eth-sr" id="eth-anuncio" role="status" aria-atomic="true"></span>
-      </div>
-    </section>
-
     <section class="finance-lab" id="orcamento-mensal" aria-labelledby="titulo-orcamento-mensal">
       <header class="fin-copy">
         <p class="fin-eyebrow">Financial App · Orçamento</p>
         <h2 id="titulo-orcamento-mensal">Quanto ainda cabe no mês?</h2>
-        <p>Experimente o orçamento de alimentação. Mude o limite ou marque quais compras entram na conta para ver o saldo da categoria.</p>
+        <p>No Financial App, as compras são agrupadas por categoria para acompanhar os gastos do mês. Em junho, a feira e o supermercado somam R$ 200 dos R$ 500 reservados para alimentação. Ajuste o limite ou selecione as compras para ver quanto resta.</p>
         <a class="return-link" href="./#financial-app">Conhecer o Financial App</a>
       </header>
       <div class="fin-surface">
@@ -148,6 +101,54 @@
             <button id="mensal-restaurar" type="button">Restaurar exemplo</button>
           </div>
         </fieldset>
+      </div>
+    </section>
+
+    <section class="finance-lab" id="carteira-cripto" aria-labelledby="titulo-carteira-cripto">
+      <header class="fin-copy">
+        <p class="fin-eyebrow">Financial App · Investimentos</p>
+        <h2 id="titulo-carteira-cripto">Quanto vale hoje o que foi investido?</h2>
+        <p>Para quem também investe, o saldo das contas é só uma parte das finanças. A carteira reúne as compras de criptomoedas e mostra quanto a mesma quantidade vale pela cotação mais recente.</p>
+        <p>Imagine uma compra de meio ether (0,5 ETH), a moeda da rede Ethereum. A US$ 1.600 por unidade, a compra custou US$ 800. Mude a cotação fictícia e o câmbio para comparar os valores em reais ou dólares.</p>
+        <a class="return-link" href="./#financial-app">Conhecer o Financial App</a>
+      </header>
+      <div class="fin-surface eth-panel">
+        <fieldset id="eth-controles" class="eth-fields" disabled>
+          <legend class="eth-sr">Simular a posição de 0,5 ETH</legend>
+          <div class="eth-head">
+            <div class="fin-result eth-result">
+              <span>Valor da posição</span>
+              <strong id="eth-valor">R$ 5.000,00</strong>
+            </div>
+            <fieldset class="eth-unit">
+              <legend class="eth-sr">Moeda de exibição</legend>
+              <label><input type="radio" name="eth-moeda" id="eth-brl" value="BRL" checked><span>Real</span></label>
+              <label><input type="radio" name="eth-moeda" id="eth-usd" value="USD"><span>Dólar</span></label>
+            </fieldset>
+          </div>
+          <p class="eth-delta" data-direcao="ganho" id="eth-resultado">Ganho de R$ 1.000,00 (+25%)</p>
+          <dl class="eth-chart" aria-label="Comparação entre o custo da compra e o valor atual do lote">
+            <div><dt>Custo de compra</dt><dd id="eth-custo">R$ 4.000,00</dd><dd class="eth-track" aria-hidden="true"><span id="eth-barra-custo" style="width:80%"></span></dd></div>
+            <div><dt>Valor da posição</dt><dd id="eth-valor-barra">R$ 5.000,00</dd><dd class="eth-track" aria-hidden="true"><span id="eth-barra-valor" style="width:100%"></span></dd></div>
+          </dl>
+          <div class="fin-control-grid eth-inputs">
+            <label class="fin-control eth-control" for="eth-preco">
+              <span>Preço de 1 ETH</span><strong id="eth-preco-lido" aria-hidden="true">US$ 2.000,00</strong>
+              <input type="range" id="eth-preco" min="800" max="3200" step="100" value="2000" aria-label="Preço de 1 ETH em dólares" aria-valuetext="2.000 dólares por ether">
+              <span class="eth-ends" aria-hidden="true"><span>US$ 800</span><span>US$ 3.200</span></span>
+            </label>
+            <label class="fin-control eth-control" for="eth-cambio">
+              <span>Câmbio de US$ 1</span><strong id="eth-cambio-lido" aria-hidden="true">R$ 5,00</strong>
+              <input type="range" id="eth-cambio" min="4" max="6.5" step="0.25" value="5" aria-label="Câmbio de um dólar em reais" aria-valuetext="5 reais por dólar">
+              <span class="eth-ends" aria-hidden="true"><span>R$ 4,00</span><span>R$ 6,50</span></span>
+            </label>
+          </div>
+          <div class="fin-actions">
+            <button id="eth-equilibrio" type="button">Testar ponto de equilíbrio</button>
+            <button id="eth-restaurar" type="button">Restaurar exemplo</button>
+          </div>
+        </fieldset>
+        <span class="eth-sr" id="eth-anuncio" role="status" aria-atomic="true"></span>
       </div>
     </section>
     <section class="lab" id="orcamento" aria-labelledby="titulo-orcamento">

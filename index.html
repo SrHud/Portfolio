@@ -101,7 +101,7 @@
           <div class="cover financial-cover" aria-hidden="true"></div>
           <div class="card-body"><div>
             <h3 id="card-financial-app">Financial App</h3>
-            <p id="desc-financial-app">Orçamento, metas e uma carteira de cripto com cotações em reais e dólares.</p>
+            <p id="desc-financial-app">Contas, orçamento e metas do mês, com uma carteira para acompanhar os investimentos.</p>
             <small class="tech-list">
               <span class="tech-label"><img src="./assets/tech/react.svg" width="20" height="20" alt="">React</span>
               <span class="tech-label"><img src="./assets/tech/python.svg" width="20" height="20" alt="">Python</span>
@@ -319,27 +319,9 @@
             </dd>
           </dl>
         </header>
-        <div class="case-body"><p>O Financial App reúne o orçamento do mês e os investimentos da pessoa. Ela pode registrar receitas e despesas à mão ou por CSV, acompanhar metas e comparar o valor pago pelas criptomoedas com o valor da carteira na última consulta.</p>
-          <h3>Quanto vale a carteira de cripto em reais?</h3>
-          <p>Em <strong>Nova Compra</strong>, a pessoa registra o ativo, a data, a quantidade e o preço pago por unidade em dólares. Ao abrir a carteira ou após registrar ou excluir uma compra, a aplicação consulta duas fontes. A <strong>DefiLlama</strong> fornece os preços das criptomoedas em dólares, e a <strong>AwesomeAPI</strong> fornece o câmbio do dólar para o real. Se há dois lotes de ETH, a API em Python busca o preço do ativo uma vez e a carteira o aplica aos dois.</p>
-          <figure class="case-figure">
-            <img src="./assets/financial-investimentos.webp"
-              srcset="./assets/financial-investimentos-640.webp 640w, ./assets/financial-investimentos.webp 1200w"
-              sizes="(max-width: 43.75em) calc(100vw - 2rem), (max-width: 70em) 54vw, 600px"
-              width="1200" height="600" loading="lazy" decoding="async" alt="O símbolo do Ethereum ligado ao dólar e ao real ilustra as duas etapas da cotação.">
-            <figcaption>
-              <strong>Quanto valem 0,5 ETH? Exemplo com cotações fictícias.</strong>
-              <dl class="investment-quote">
-                <div><dt>Preço de 1 ETH</dt><dd>US$ 2.000</dd></div>
-                <div><dt>Câmbio de US$ 1</dt><dd>R$ 5</dd></div>
-                <div><dt>Valor de 0,5 ETH</dt><dd>R$ 5.000</dd></div>
-              </dl>
-            </figcaption>
-          </figure>
-          <p>Em um teste com essas cotações simuladas, o lote comprado por US$ 800 passou a valer US$ 1.000. Ao trocar a moeda da tela, a diferença de US$ 200 apareceu como R$ 1.000. A carteira usa o câmbio da consulta para converter tanto o custo de compra quanto o valor de mercado.</p>
-          <p class="case-demo"><a href="./demonstracoes.html#carteira-cripto">Simular o valor da carteira de cripto</a></p>
+        <div class="case-body"><p>Uma compra no supermercado e uma transferência para a poupança reduzem o saldo da conta corrente. Na hora de fechar o mês, só a compra entra nos gastos de alimentação. O Financial App reúne as contas em um painel para que a pessoa entenda para onde foi o dinheiro e quanto ainda pode gastar em cada categoria.</p>
           <h3>Dos lançamentos ao orçamento</h3>
-          <p>Uma compra de R$ 80 e outra de R$ 120, ambas em alimentação, aparecem como R$ 200 nessa categoria. Se o limite do mês for R$ 500, o orçamento mostra 40% usado e R$ 300 disponíveis. Despesas anuladas ficam fora da soma.</p>
+          <p>A pessoa registra receitas e despesas à mão ou importa os lançamentos de um arquivo CSV. Uma compra de R$ 80 e outra de R$ 120, ambas em alimentação, aparecem como R$ 200 nessa categoria. Se o limite do mês for R$ 500, o orçamento mostra 40% usado e R$ 300 disponíveis. Despesas anuladas ficam fora da soma.</p>
           <figure class="case-figure">
             <img src="./assets/financial-categorias.webp"
               srcset="./assets/financial-categorias-640.webp 640w, ./assets/financial-categorias.webp 1200w"
@@ -362,6 +344,26 @@
             <figcaption>Neste exemplo fictício, as duas contas somam R$ 1.000 antes e depois da transferência. A movimentação acrescenta zero às receitas e às despesas do mês.</figcaption>
           </figure>
           <aside class="case-proof"><strong>Como a regra foi verificada</strong><p>Um teste local chamou a API Flask com duas contas fictícias em SQLite e reproduziu os saldos da ilustração. Em outro cenário, uma despesa de R$ 50 consumiu 25% de um limite de R$ 200, mesmo com uma despesa anulada e outra do mês anterior registradas na mesma categoria.</p><small>Verificação da API com dados fictícios · <time datetime="2026-12-01">1 de dezembro de 2026</time></small></aside>
+          <h3>Do saldo das contas à carteira de investimentos</h3>
+          <p>Depois de fechar as contas do mês, quem investe também quer saber quanto vale o que já comprou. A quantidade de um ativo pode continuar igual enquanto seu preço muda. Na carteira de criptomoedas, o Financial App coloca lado a lado o valor pago na compra e o valor estimado na última cotação.</p>
+          <p>Imagine uma compra de meio ether (0,5 ETH), a moeda da rede Ethereum. Em <strong>Nova Compra</strong>, a pessoa registra a data, o ativo, a quantidade e o preço por unidade em dólares. Se cada ether custava US$ 1.600 no dia, ela pagou US$ 800 pelo lote.</p>
+          <figure class="case-figure">
+            <img src="./assets/financial-investimentos.webp"
+              srcset="./assets/financial-investimentos-640.webp 640w, ./assets/financial-investimentos.webp 1200w"
+              sizes="(max-width: 43.75em) calc(100vw - 2rem), (max-width: 70em) 54vw, 600px"
+              width="1200" height="600" loading="lazy" decoding="async" alt="O símbolo do Ethereum ligado ao dólar e ao real ilustra as duas etapas da cotação.">
+            <figcaption>
+              <strong>Quanto valem 0,5 ETH? Exemplo com cotações fictícias.</strong>
+              <dl class="investment-quote">
+                <div><dt>Preço de 1 ETH</dt><dd>US$ 2.000</dd></div>
+                <div><dt>Câmbio de US$ 1</dt><dd>R$ 5</dd></div>
+                <div><dt>Valor de 0,5 ETH</dt><dd>R$ 5.000</dd></div>
+              </dl>
+            </figcaption>
+          </figure>
+          <p>A carteira atualiza os valores quando a pessoa abre a tela, registra uma compra ou exclui um lote. A API em Python consulta a <strong>DefiLlama</strong> para obter os preços em dólares e a <strong>AwesomeAPI</strong> para obter o câmbio do dólar para o real. Se houver dois lotes de ETH, a mesma cotação serve para os dois.</p>
+          <p>No teste com os valores da ilustração, o lote comprado por US$ 800 passou a valer US$ 1.000. Ao exibir a carteira em reais, a tela usou o mesmo câmbio para os dois valores e mostrou R$ 4.000 de custo e R$ 5.000 de valor estimado.</p>
+          <p class="case-demo"><a href="./demonstracoes.html#carteira-cripto">Simular o valor da carteira de cripto</a></p>
           <div class="case-footer"><a href="#projetos">Voltar aos projetos</a><a class="next-case" href="#studio">Próximo estudo <strong>Studio <span aria-hidden="true">→</span></strong></a></div>
         </div>
       </article>
