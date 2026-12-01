@@ -78,15 +78,36 @@
           <dl class="stack">
             <dt>Interface</dt><dd>TypeScript e React 19</dd>
             <dt>Cena 3D</dt><dd>Three.js, React Three Fiber e Drei</dd>
-            <dt>Imagens no servidor</dt><dd>API de imagens da OpenAI e Sharp</dd>
+            <dt>IA e processamento de mídia</dt><dd>Seedream 5 Pro, Kling 2.5 Turbo Pro, Stable Audio e Sharp</dd>
           </dl>
         </header>
         <div class="case-body"><p>Quem apresenta um ambiente precisa escolher o que o cliente vai ver. No Studio, o profissional explora o modelo, posiciona a câmera e salva os enquadramentos que melhor explicam o espaço.</p>
           <p>As vistas capturadas servem de referência para criar imagens com IA. O passeio pelo modelo também pode ser gravado em vídeo para mostrar como os ambientes se conectam.</p>
+          <h3>Modelos de IA por etapa</h3>
+          <dl class="model-roles">
+            <dt>Imagem e iluminação</dt>
+            <dd><strong>Seedream 5 Pro</strong> é o modelo padrão de imagem para novos projetos. Recebe a vista do ambiente e referências de materiais ou produtos. O Studio também o usa para criar uma versão noturna da cena.</dd>
+            <dt>Enquadramento e direção</dt>
+            <dd><strong>GPT-4.1 mini</strong> é o padrão para avaliar ângulos e conferir a fidelidade visual. Na direção cinematográfica assistida, <strong>GPT-6 Astra</strong> analisa as vistas aprovadas e propõe a ordem das tomadas.</dd>
+            <dt>Vídeo e tours 3D</dt>
+            <dd><strong>Kling 2.5 Turbo Pro</strong> é o padrão de vídeo para animar uma imagem aprovada. Na versão de tours 3D, o fluxo cinematográfico integra <strong>Seedance 2.5</strong>, que pode partir de uma imagem ou usar um vídeo-guia gravado no modelo GLB como referência para o movimento.</dd>
+            <dt>Trilha sonora</dt>
+            <dd><strong>Stable Audio</strong> gera uma trilha instrumental opcional a partir do clima escolhido para o tour.</dd>
+          </dl>
+          <details class="model-options">
+            <summary>Outros modelos e quando entram no fluxo</summary>
+            <ul>
+              <li><strong>Edição de imagens.</strong> O catálogo inclui Nano Banana, Nano Banana Pro, Nano Banana 2, GPT Image 2 e GPT Image 2.5 nas variantes Flare e Sunburst. A edição localizada com Sunburst usa uma máscara para indicar a região a alterar.</li>
+              <li><strong>Controle de geometria.</strong> FLUX Canny usa os contornos da imagem. FLUX Depth recebe um mapa de profundidade capturado da mesma câmera. FLUX Kontext Max também está disponível para editar a vista.</li>
+              <li><strong>Alternativas de vídeo.</strong> O Studio oferece Kling 2.1 Standard, Kling 3.0 Pro, Veo 3.1, Wan 2.2 A14B e MiniMax H3 Max. O envio dos quadros inicial e final depende do suporte de cada modelo.</li>
+              <li><strong>Ampliação.</strong> Topaz High Fidelity V3, via Topaz Precision, amplia imagens em 2×. FLUX Video Upscale é uma opção para aumentar a resolução do tour.</li>
+              <li><strong>Análise opcional de cena.</strong> Na versão de tours, a implementação inclui GPT-6.1 Terra como modelo configurável do diretor de cena.</li>
+            </ul>
+          </details>
           <h3>Como reproduzir um enquadramento</h3>
           <p>Para recriar uma vista, o Studio salva três valores junto à captura: a posição da câmera, o ponto para o qual ela olha e o campo de visão. O React Three Fiber integra a cena Three.js à interface React. Com o modelo aberto, o profissional pode voltar ao mesmo ponto de vista para comparar imagens.</p>
           <h3>O que roda no navegador</h3>
-          <p>Na importação local, o navegador abre o GLB e captura a vista. Isso dispensa o envio do modelo original para enquadrar a cena, mas exige selecionar o arquivo novamente em outra sessão. Quando o usuário pede uma imagem com IA, uma das rotas no servidor usa a captura como referência para a API da OpenAI e o Sharp para tratar as imagens.</p>
+          <p>Na importação local, o navegador abre o GLB e captura a vista. Isso dispensa o envio do modelo original para enquadrar a cena, mas exige selecionar o arquivo novamente em outra sessão. Na geração com IA, o servidor prepara as imagens com Sharp e envia as referências ao modelo escolhido por meio da fal.ai.</p>
           <h3>Um detalhe que virou teste</h3>
           <p>Depois de um giro com o mouse, os controles de órbita podem continuar movendo a câmera por inércia. Um teste usa uma câmera de perspectiva e os controles do Three.js para verificar que esse movimento residual não desloque uma vista restaurada.</p>
         </div>

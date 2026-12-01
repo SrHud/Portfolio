@@ -8,7 +8,7 @@ Crio plataformas, automações e experiências 3D. Os projetos abaixo mostram co
 
 | Projeto | Tecnologias centrais | Uma decisão de engenharia |
 | --- | --- | --- |
-| [Studio](https://srhud.github.io/Portfolio/#studio) | TypeScript, React, React Three Fiber, Three.js | Salva a posição, o alvo e o campo de visão da câmera para reproduzir uma vista do ambiente. A captura local pode ser usada como referência na edição de imagens por IA. |
+| [Studio](https://srhud.github.io/Portfolio/#studio) | TypeScript, React Three Fiber, Three.js, Seedream 5 Pro, Kling 2.5 Turbo Pro, Stable Audio | Salva o enquadramento 3D para reutilizar a vista como referência de imagem. A direção assistida usa GPT-6 Astra para organizar as tomadas. A versão de tours integra Seedance 2.5 para clipes guiados pelo percurso 3D. |
 | [Specta](https://srhud.github.io/Portfolio/#specta) | TypeScript, Next.js, React, PostgreSQL, Drizzle ORM | Salva os valores na emissão do orçamento. A comparação entre versões continua válida se o catálogo mudar ou um item trocar de ambiente. |
 | [ForFlip Agents](https://srhud.github.io/Portfolio/#agents) | JavaScript, Node.js, Express, Cloud Vision, Gemini, SQLite | Combina identificadores de mensagens, assinaturas de arquivos e a identidade fiscal da nota para reconhecer diferentes tipos de reenvio antes de gravar na planilha. |
 | [ForFlip Website](https://srhud.github.io/Portfolio/#forflip-website) | TypeScript, React, Vite, TanStack Query, Supabase | Mantém os filtros imobiliários na URL para compartilhar uma busca. No acompanhamento da obra, cada link tem sua própria chave de cache. |
