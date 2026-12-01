@@ -17,7 +17,7 @@
   <meta property="og:image:alt" content="Hudson Abrantes. Aplicações web, automação e 3D. Ilustração de uma sala em maquete.">
   <meta name="twitter:card" content="summary_large_image">
   <title>Hudson Abrantes · Resumo técnico</title>
-  <link rel="stylesheet" href="./resumo.css?v=estudos">
+  <link rel="stylesheet" href="./resumo.css?v=editorial-5">
 </head>
 <body>
   <a class="skip-link" href="#principal">Ir ao conteúdo</a>
@@ -34,7 +34,7 @@
         <h1 id="nome">Hudson Abrantes</h1>
         <p>Desenvolvo aplicações web em React, automações em Node.js e APIs em Python. Nos cinco projetos deste portfólio, essas tecnologias atendem a tarefas como restaurar uma câmera 3D, preservar o preço de uma proposta e conferir os saldos de uma carteira.</p>
         <div class="summary-actions">
-          <a href="./hudson-abrantes-resumo-tecnico.pdf?v=estudos" download="hudson-abrantes-resumo-tecnico.pdf">Baixar PDF <span aria-hidden="true">↓</span></a>
+          <a href="./hudson-abrantes-resumo-tecnico.pdf?v=editorial-5" download="hudson-abrantes-resumo-tecnico.pdf">Baixar PDF · 5 páginas <span aria-hidden="true">↓</span></a>
           <button type="button" hidden id="print-button">Imprimir</button>
         </div>
       </header>
@@ -70,7 +70,6 @@
         <img src="./assets/specta-materiais-render.webp" width="1200" height="600" alt="Amostras de madeira e tecido ao lado de uma sala que combina os dois materiais.">
         <figcaption><strong>Materiais em contexto.</strong> No Specta, o arquiteto pode mostrar ao cliente como o tecido e a madeira escolhidos para o orçamento aparecem juntos no ambiente. Ilustração do fluxo.</figcaption>
       </figure>
-      <div class="folio"><a href="https://github.com/SrHud">Hudson Abrantes · GitHub</a><a href="https://srhud.github.io/Portfolio/">Portfólio</a><span>1 / 3</span></div>
     </section>
     <section class="sheet" aria-labelledby="operacao">
       <header class="chapter"><h2 id="operacao">Documentos fiscais e gestão de obras</h2></header>
@@ -101,7 +100,6 @@
         <img src="./assets/forflip-planejamento-obra.webp" width="1200" height="600" alt="A mesma sala aparece primeiro com o contrapiso nivelado e depois com parte do piso assentado.">
         <figcaption><strong>Dependência entre serviços.</strong> O contrapiso precisa estar pronto para o assentamento começar. O cronograma registra essa relação e o diário documenta a execução. Reforma ilustrativa.</figcaption>
       </figure>
-      <div class="folio"><a href="https://github.com/SrHud">Hudson Abrantes · GitHub</a><a href="https://srhud.github.io/Portfolio/">Portfólio</a><span>2 / 3</span></div>
     </section>
     <section class="sheet" aria-labelledby="financas">
       <header class="chapter"><h2 id="financas">Finanças pessoais</h2></header>
@@ -125,13 +123,153 @@
         <p class="evidence"><strong>Exemplo validado na API e na interface.</strong> Com cotações simuladas, meio ether (0,5 ETH) comprado por US$ 800 passou a valer US$ 1.000. Com o dólar a R$ 5, a tela mostrou custo de R$ 4.000 e valor de R$ 5.000. A comparação usa o mesmo câmbio para os dois valores.</p>
         <p class="project-links"><a href="./demonstracoes.html#carteira-cripto">Simular o valor da carteira</a></p>
       </article>
-      <div class="folio"><a href="https://github.com/SrHud">Hudson Abrantes · GitHub</a><a href="https://srhud.github.io/Portfolio/">Portfólio</a><span>3 / 3</span></div>
     </section>
   </main>
   <footer class="wrap">
     <a href="https://github.com/SrHud">GitHub · @SrHud</a>
     <a href="https://srhud.github.io/Portfolio/">srhud.github.io/Portfolio/</a>
   </footer>
+  <div class="print-edition" hidden>
+    <section class="print-page" aria-labelledby="impresso-1">
+      <header class="byline">
+        <div><span class="monogram" aria-hidden="true">h.</span><h1 class="author">Hudson Abrantes</h1></div>
+        <p>Portfólio <b>técnico</b></p>
+      </header>
+      <div class="identity"><strong>Studio</strong><span>Visualização 3D</span></div>
+      <h2 id="impresso-1">A mesma sala,<br><em>pelo mesmo ângulo.</em></h2>
+      <p class="standfirst">O arquiteto abre um modelo 3D no navegador, escolhe o que o cliente vai ver e usa essa vista para produzir imagens e vídeos do ambiente.</p>
+
+      <figure class="split-feature">
+        <img src="./assets/studio-enquadramento.webp" loading="lazy" width="1200" height="600" alt="Planta de uma sala e perspectiva do sofá a partir da câmera indicada na planta.">
+        <figcaption><b>O ponto de vista</b>Na planta, o cone indica o que entra no quadro. Ao lado, a sala vista dessa posição.<small>Ilustração do enquadramento.</small></figcaption>
+      </figure>
+      <div class="two-up">
+        <section><h3>Restaurar a câmera</h3><p>A captura registra a posição, o alvo e o campo de visão. Ao reabrir o modelo GLB, o arquiteto recupera a perspectiva salva e compara versões da sala.</p></section>
+        <section><h3>Preservar a aprovação</h3><p>A aprovação aponta para a versão que o arquiteto viu. Se outra geração termina enquanto ele revisa a cena, a apresentação mantém a imagem escolhida.</p></section>
+      </div>
+      <section class="models"><h3>Modelos de IA no fluxo de criação</h3>
+        <dl class="rows">
+          <div><dt>Imagem e direção</dt><dd>O Sharp prepara as referências para o <strong>Seedream 5 Pro</strong>. O <strong>GPT-4.1 mini</strong> avalia ângulos e o <strong>GPT-6 Astra</strong> sugere a sequência de tomadas.</dd></div>
+          <div><dt>Vídeo e som</dt><dd>O <strong>Kling 2.5 Turbo Pro</strong> anima a imagem aprovada. O <strong>Seedance 2.5</strong> aceita o tour 3D como vídeo-guia e o <strong>Stable Audio</strong> gera a trilha opcional.</dd></div>
+        </dl>
+      </section>
+      <aside class="finding"><div class="finding-title"><span>6</span><strong>testes de câmera aprovados</strong></div>
+        <p>Em um dos testes locais, os controles avançaram 20 quadros e a vista foi reaplicada cinco vezes. A posição e a orientação ficaram dentro da tolerância. <small>Execução em 1º de dezembro de 2026.</small></p></aside>
+
+      <div class="endmatter">
+        <p class="technology"><strong>Tecnologias</strong><span>TypeScript · React Three Fiber · Three.js · Sharp</span></p>
+        <nav class="actions" aria-label="Links de Studio"><a href="https://srhud.github.io/Portfolio/#studio">Explorar o Studio e os modelos de IA</a></nav>
+      </div>
+      <footer class="print-folio"><a href="https://srhud.github.io/Portfolio/">srhud.github.io/Portfolio</a><a href="https://github.com/SrHud">GitHub · @SrHud</a><span>01 / 05</span></footer>
+    </section>
+
+    <section class="print-page" aria-labelledby="impresso-2">
+      <header class="byline">
+        <div><span class="monogram" aria-hidden="true">h.</span><p class="author">Hudson Abrantes</p></div>
+        <p>Portfólio <b>técnico</b></p>
+      </header>
+      <div class="identity"><strong>Specta</strong><span>Especificação e orçamentos</span></div>
+      <h2 id="impresso-2">Os materiais da proposta,<br><em>juntos no ambiente.</em></h2>
+      <p class="standfirst">O arquiteto especifica os produtos por ambiente e leva as referências do catálogo ao Studio. O cliente vê a combinação no render e pode comentar a imagem na galeria.</p>
+
+      <figure class="panorama materials">
+        <img src="./assets/specta-materiais-render.webp" loading="lazy" width="1200" height="600" alt="Amostras de tecido verde e madeira ao lado da sala que combina sofá e mesa nesses acabamentos.">
+        <figcaption>O tecido do sofá e a madeira da mesa, da amostra à composição da sala. Ilustração do fluxo de especificação.</figcaption>
+      </figure>
+      <div class="two-up">
+        <section><h3>O preço na data da proposta</h3><p>Na emissão, a aplicação guarda itens, condições e totais. Mesmo que o catálogo seja reajustado, a comparação usa os valores históricos de cada versão, em centavos.</p></section>
+        <section><h3>A cadeira mudou de sala</h3><p>O identificador da peça acompanha as duas versões. Ao mover uma cadeira da sala para o escritório, o comparador reconhece o mesmo item e registra a mudança de ambiente.</p></section>
+      </div>
+      <aside class="finding"><div class="finding-title"><span>11</span><strong>testes do comparador aprovados</strong></div>
+        <p>No teste da cadeira, o resultado foi uma alteração, zero inclusões e zero remoções. Ao inverter as versões, o sinal da diferença de preço também se inverteu. <small>Execução local em 1º de dezembro de 2026.</small></p></aside>
+
+      <div class="endmatter">
+        <p class="technology"><strong>Tecnologias</strong><span>TypeScript · Next.js · Drizzle ORM · PostgreSQL</span></p>
+        <nav class="actions" aria-label="Links de Specta"><a href="https://srhud.github.io/Portfolio/#specta">Ver o estudo do Specta</a><a href="https://srhud.github.io/Portfolio/demonstracoes.html#orcamento">Comparar duas propostas</a></nav>
+      </div>
+      <footer class="print-folio"><a href="https://srhud.github.io/Portfolio/">srhud.github.io/Portfolio</a><a href="https://github.com/SrHud">GitHub · @SrHud</a><span>02 / 05</span></footer>
+    </section>
+
+    <section class="print-page" aria-labelledby="impresso-3">
+      <header class="byline">
+        <div><span class="monogram" aria-hidden="true">h.</span><p class="author">Hudson Abrantes</p></div>
+        <p>Portfólio <b>técnico</b></p>
+      </header>
+      <div class="identity"><strong>ForFlip Agents</strong><span>Automação de documentos</span></div>
+      <h2 id="impresso-3">Da foto da nota<br><em>às linhas da planilha.</em></h2>
+      <p class="standfirst">Uma foto ou um PDF chega pelo WhatsApp. O agente fiscal extrai os dados da compra e registra no Google Sheets tanto o resumo quanto os produtos.</p>
+
+      <figure class="panorama fiscal">
+        <img src="./assets/fiscal-para-impressao.svg" loading="lazy" width="1200" height="440" alt="Exemplo fictício. Tinta de R$ 120 e lixa de R$ 15 somam R$ 135 na nota e na planilha.">
+        <figcaption>Exemplo fictício de transcrição. Os dois itens permitem conferir de onde vem o total de R$ 135.</figcaption>
+      </figure>
+      <section class="prose"><h3>Do documento aos campos</h3><p>O agente aproveita o texto de PDFs quando disponível. Para imagens, o Cloud Vision reconhece os caracteres. O Gemini organiza os campos e o agente normaliza itens e valores antes de gravá-los na planilha.</p></section>
+      <section class="matrix"><h3>Como reconhecer a mesma nota em três reenvios</h3>
+        <table><thead><tr><th>O que chegou</th><th>O que o agente confere</th></tr></thead>
+        <tbody><tr><td>Um evento repetido do WhatsApp</td><td>Identificador do evento entre os recebidos recentemente.</td></tr>
+        <tr><td>O mesmo arquivo em outra mensagem</td><td>Assinatura do arquivo já registrada no SQLite.</td></tr>
+        <tr><td>Outra foto da mesma nota</td><td>Número da nota e CNPJ do emitente, mesmo que a foto tenha mudado.</td></tr></tbody></table>
+      </section>
+
+      <div class="endmatter">
+        <p class="technology"><strong>Tecnologias</strong><span>JavaScript · Node.js · Express · SQLite · Google Sheets API</span></p>
+        <nav class="actions" aria-label="Links de ForFlip Agents"><a href="https://srhud.github.io/Portfolio/#agents">Ver o estudo do agente fiscal</a><a href="https://srhud.github.io/Portfolio/demonstracoes.html#reenvios">Simular o reenvio da nota</a></nav>
+      </div>
+      <footer class="print-folio"><a href="https://srhud.github.io/Portfolio/">srhud.github.io/Portfolio</a><a href="https://github.com/SrHud">GitHub · @SrHud</a><span>03 / 05</span></footer>
+    </section>
+
+    <section class="print-page" aria-labelledby="impresso-4">
+      <header class="byline">
+        <div><span class="monogram" aria-hidden="true">h.</span><p class="author">Hudson Abrantes</p></div>
+        <p>Portfólio <b>técnico</b></p>
+      </header>
+      <div class="identity"><strong>ForFlip Website</strong><span>Gestão de obras</span></div>
+      <h2 id="impresso-4">Da obra planejada<br><em>à escolha do acabamento.</em></h2>
+      <p class="standfirst">A equipe organiza serviços e datas. Na área do comprador, o cliente acompanha a reforma, consulta os diários com fotos e escolhe os acabamentos de cada ambiente.</p>
+
+      <figure class="panorama">
+        <img src="./assets/forflip-planejamento-obra.webp" loading="lazy" width="1200" height="600" alt="Dois momentos de uma reforma ilustrativa: contrapiso nivelado e piso em assentamento.">
+        <figcaption>O assentamento depende do preparo do contrapiso. O cronograma liga os dois serviços, e o diário documenta a execução. Reforma ilustrativa.</figcaption>
+      </figure>
+      <div class="two-up">
+        <section><h3>O que a equipe planeja</h3><p>O cronograma de Gantt relaciona etapas e responsáveis. Se o contrapiso atrasa, a equipe pode recalcular a instalação do piso e comparar as novas datas com o plano original.</p><p>Na exportação do relatório em PDF, a equipe escolhe se inclui cronograma, etapas e diário.</p></section>
+        <section><h3>O que o comprador vê</h3><p>O painel mostra a fase atual, as datas e as etapas já concluídas. No diário, o cliente abre o relato de cada dia e amplia as fotos da obra.</p><p>Por ambiente, ele compara opções incluídas e adicionais. O rascunho fica salvo e sinaliza opções que saíram do catálogo. A equipe pode exportar as escolhas confirmadas.</p></section>
+      </div>
+      <aside class="note"><h3>Como cada link encontra sua obra</h3><p>O identificador do link faz parte da consulta ao Supabase e da chave de cache no TanStack Query. Ao abrir outro acompanhamento, a aplicação busca os dados daquele projeto.</p></aside>
+
+      <div class="endmatter">
+        <p class="technology"><strong>Tecnologias</strong><span>TypeScript · React · Vite · TanStack Query · Supabase</span></p>
+        <nav class="actions" aria-label="Links de ForFlip Website"><a href="https://srhud.github.io/Portfolio/#forflip-website">Ver o estudo da obra</a><a href="https://forflip.com.br/">Visitar a ForFlip</a></nav>
+      </div>
+      <footer class="print-folio"><a href="https://srhud.github.io/Portfolio/">srhud.github.io/Portfolio</a><a href="https://github.com/SrHud">GitHub · @SrHud</a><span>04 / 05</span></footer>
+    </section>
+
+    <section class="print-page" aria-labelledby="impresso-5">
+      <header class="byline">
+        <div><span class="monogram" aria-hidden="true">h.</span><p class="author">Hudson Abrantes</p></div>
+        <p>Portfólio <b>técnico</b></p>
+      </header>
+      <div class="identity"><strong>Financial App</strong><span>Finanças pessoais</span></div>
+      <h2 id="impresso-5">Para onde foi<br><em>o dinheiro do mês?</em></h2>
+      <p class="standfirst">Pagar o mercado e transferir dinheiro para a poupança reduzem o saldo da conta corrente. Só a compra entra nos gastos do mês. O painel reúne orçamento, saldo e metas para acompanhar essas diferenças.</p>
+
+      <figure class="split-feature finance">
+        <img src="./assets/financial-fluxo.webp" loading="lazy" width="800" height="546" alt="Diagrama de Sankey. R$ 3.000 de receita se dividem entre moradia, alimentação, transporte e a sobra do mês.">
+        <figcaption><b>R$ 600</b><strong>de sobra no mês</strong>Dos R$ 3.000 recebidos, R$ 1.200 foram para moradia, R$ 800 para alimentação e R$ 400 para transporte.<small>Captura do aplicativo com dados fictícios.</small></figcaption>
+      </figure>
+      <div class="two-up">
+        <section><h3>Orçamento e metas</h3><p>Os lançamentos podem ser manuais ou vir de um CSV. Num teste da API, R$ 50 consumiram 25% de um limite de R$ 200. Uma despesa anulada e outra do mês anterior ficaram fora da soma.</p><p>O Sankey mostra o destino da receita. A projeção usa três meses de histórico, e as metas acompanham as contribuições registradas.</p></section>
+        <section><h3>Transferências entre contas</h3><p>Uma única operação registra a origem e o destino. No teste com a API Flask e SQLite, transferir R$ 200 mudou os saldos de R$ 800 e R$ 200 para R$ 600 e R$ 400.</p><p>O total permaneceu em <strong>R$ 1.000</strong>. A transferência acrescentou zero às receitas e às despesas do mês.</p></section>
+      </div>
+      <section class="note"><h3>Do saldo disponível à carteira de investimentos</h3><p>Para comparar o custo das compras com o valor atual, o serviço consulta preços de cripto em dólar na <strong>DefiLlama</strong> e o câmbio USD/BRL na <strong>AwesomeAPI</strong>. No teste com cotações simuladas, 0,5 ETH comprados por US$ 800 passaram a valer US$ 1.000. A R$ 5 por dólar, a tela mostrou R$ 4.000 de custo e R$ 5.000 de valor estimado.</p></section>
+
+      <div class="endmatter">
+        <p class="technology"><strong>Tecnologias</strong><span>React · Recharts · Python · Flask · SQLAlchemy · SQLite</span></p>
+        <nav class="actions" aria-label="Links de Financial App"><a href="https://srhud.github.io/Portfolio/#financial-app">Ver o estudo</a><a href="https://srhud.github.io/Portfolio/demonstracoes.html#orcamento-mensal">Testar o orçamento</a><a href="https://srhud.github.io/Portfolio/demonstracoes.html#carteira-cripto">Simular a carteira</a></nav>
+      </div>
+      <footer class="print-folio"><a href="https://srhud.github.io/Portfolio/">srhud.github.io/Portfolio</a><a href="https://github.com/SrHud">GitHub · @SrHud</a><span>05 / 05</span></footer>
+    </section>
+    </div><!-- /print-edition -->
   <script>
     const printButton = document.getElementById("print-button");
     printButton.hidden = false;
