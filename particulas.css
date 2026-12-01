@@ -1,6 +1,6 @@
 .cursor-particles { display: none; }
 
-@media screen and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+@media screen and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
   body { isolation: isolate; }
   .cursor-particles {
     display: block;
@@ -12,8 +12,21 @@
     contain: strict;
     color: var(--accent);
   }
-  .cursor-particles i {
+  .cursor-particles > span {
     position: absolute;
+    top: calc(100% + 12px);
+    animation: bubble-rise linear infinite;
+  }
+  .cursor-particles.is-paused > span { animation-play-state: paused; }
+  @keyframes bubble-rise {
+    from { transform: translate(0, 0); }
+    25%  { transform: translate(var(--drift), calc(var(--rise) * .25)); }
+    50%  { transform: translate(0, calc(var(--rise) * .5)); }
+    75%  { transform: translate(calc(-1 * var(--drift)), calc(var(--rise) * .75)); }
+    to   { transform: translate(0, var(--rise)); }
+  }
+  .cursor-particles i {
+    display: block;
     width: var(--size);
     height: var(--size);
     border-radius: 50%;
@@ -21,7 +34,7 @@
     opacity: var(--rest-opacity);
     transition: transform 380ms cubic-bezier(.22,.68,.18,1), opacity 320ms ease-out;
   }
-  .cursor-particles i:nth-child(9n + 3) {
+  .cursor-particles > span:nth-child(7n + 3) i {
     width: 4.5px;
     height: 4.5px;
     background: transparent;
