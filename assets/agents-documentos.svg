@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 125" role="img"><title>Nota de compra e planilha com as linhas organizadas</title>
+<defs><filter id="s"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<rect width="340" height="125" fill="#deeae6"/><g transform="translate(35 9) scale(.84)">
+<path d="m143 95 110-18 23 17-104 20z" fill="#70988a" opacity=".31" filter="url(#s)"/>
+<g transform="translate(204 17) rotate(10 45 45) skewX(-4)">
+  <rect x="2" y="4" width="91" height="87" rx="3" fill="#90a79a"/>
+  <rect width="91" height="87" rx="3" fill="#d1dfcd" stroke="#799889"/>
+  <path d="M3 0H88Q91 0 91 3V14H0V3Q0 0 3 0" fill="#547667"/>
+  <circle cx="6" cy="7" r="1.5" fill="#b6c8b0"/><circle cx="12" cy="7" r="1.5" fill="#93ae99"/>
+  <rect x="10" y="22" width="73" height="57" rx="1.5" fill="#eaf0df"/>
+  <path d="M10 22H83V35H10Z" fill="#b8cbb8"/><path d="M47 22V79" stroke="#aebfaa"/>
+  <path d="M15 28h17m23 0h12" stroke="#749180" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M11 37H83" stroke="#b2c5b6" stroke-width=".9"/><rect x="15" y="41" width="15" height="2.1" rx=".8" fill="#839a8c"/><rect x="56" y="41" width="13" height="2.1" rx=".8" fill="#9cb1a1"/><path d="M11 49H83" stroke="#b2c5b6" stroke-width=".9"/><rect x="15" y="53" width="18" height="2.1" rx=".8" fill="#839a8c"/><rect x="56" y="53" width="15" height="2.1" rx=".8" fill="#9cb1a1"/><path d="M11 61H83" stroke="#b2c5b6" stroke-width=".9"/><rect x="15" y="65" width="21" height="2.1" rx=".8" fill="#839a8c"/><rect x="56" y="65" width="17" height="2.1" rx=".8" fill="#9cb1a1"/><path d="M11 73H83" stroke="#b2c5b6" stroke-width=".9"/><rect x="15" y="77" width="15" height="2.1" rx=".8" fill="#839a8c"/><rect x="56" y="77" width="13" height="2.1" rx=".8" fill="#9cb1a1"/>
+</g>
+<g transform="translate(143 17) rotate(-9 31 40)">
+  <path d="M4 3H50L64 18v67l-5-2-4 4-6-3-5 4-6-3-5 4-6-3-5 4-6-3-5 4-5-3-3 2Z" fill="#9faf9e"/>
+  <path d="M1 0H48L62 15v68l-5-3-4 4-6-3-5 4-6-3-5 4-6-3-5 4-6-3-5 4-5-3-3 2Z" fill="#fbf4df" stroke="#bdbeaa" stroke-width=".9"/>
+  <path d="M48 0v13q0 2 3 2h11" fill="#e6dfc8" stroke="#c8c4ab" stroke-width=".8"/>
+  <path d="M9 13h17 M9 18h23" stroke="#7d9281" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M9 27h43 M9 52h43" stroke="#9fae9b" stroke-width="1" stroke-dasharray="2 2"/>
+  <path d="M10 33h20m11 0h9m-40 7h17m14 0h9m-40 7h24m7 0h9m-26 13h26" stroke="#a3af99" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M11 67v7m3-7v7m3-7v7m2-7v7m4-7v7m3-7v7m3-7v7m2-7v7m5-7v7m2-7v7m3-7v7m4-7v7" stroke="#798878" stroke-width="1.4"/>
+</g>
+<circle cx="256" cy="92" r="12" fill="#5c7b68"/><path d="m250 92 4 4 8-9" fill="none" stroke="#f1eed4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

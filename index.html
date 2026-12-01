@@ -5,96 +5,110 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9faf7">
   <meta name="description" content="Conheça a engenharia dos projetos de Hudson Abrantes, da captura 3D com Three.js e React ao versionamento de orçamentos e à automação de notas fiscais com Node.js.">
-  <meta property="og:title" content="Hudson Abrantes — Portfólio">
-  <meta property="og:description" content="Explore o Studio, o Specta, as automações do ForFlip Agents e a plataforma imobiliária ForFlip Website.">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="canonical" href="https://srhud.github.io/Portfolio/">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://srhud.github.io/Portfolio/">
+  <meta property="og:title" content="Hudson Abrantes · Aplicações web, automação e 3D">
+  <meta property="og:description" content="Explore os projetos, as decisões de engenharia e as demonstrações interativas de Hudson Abrantes.">
+  <meta property="og:image" content="https://srhud.github.io/Portfolio/assets/portfolio-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hudson Abrantes. Aplicações web, automação e 3D. Ilustração de uma sala em maquete.">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Hudson Abrantes — Portfólio</title>
   <link rel="stylesheet" href="./portfolio.css">
   <script defer src="./portfolio.js"></script>
 </head>
-<body>
+<body class="portfolio-page">
   <a class="skip" href="#principal">Ir ao conteúdo</a>
   <header class="masthead frame">
     <a class="signature" href="./" aria-label="Hudson Abrantes, início">
       <span class="monogram" aria-hidden="true">h.</span>
       <span>Hudson Abrantes<small>@SrHud</small></span>
     </a>
-    <nav aria-label="Navegação principal">
-      <a href="#projetos">Projetos</a>
-      <a href="https://github.com/SrHud">Perfil no GitHub</a>
+    <nav class="section-nav" aria-label="Navegação principal">
+      <a href="#projetos" aria-current="page">Projetos</a>
+      <a href="./demonstracoes.html">Demonstrações</a>
+      <a href="./resumo.html">Resumo técnico</a>
+      <a href="https://github.com/SrHud">GitHub</a>
     </nav>
   </header>
   <main class="frame" id="principal">
-    <section class="intro" aria-labelledby="intro-titulo">
-      <div>
-        <p class="eyebrow intro-name">Hudson Abrantes</p>
-        <h1 id="intro-titulo">Ideias que<br>ganham <em>forma.</em></h1>
-      </div>
+    <section class="intro" id="projetos" aria-labelledby="intro-titulo">
       <div class="intro-copy">
-        <p>Desenvolvo aplicações web em TypeScript e automações em JavaScript. Explore como uma cena 3D vira uma apresentação, um orçamento preserva seus preços e uma nota fiscal chega à planilha.</p>
+        <h1 id="intro-titulo">Aplicações web,<br><em>automação e 3D.</em></h1>
+        <p>Crio aplicações em TypeScript e JavaScript para visualizar ambientes, acompanhar obras e transformar notas fiscais em planilhas.</p>
         <div class="reading-links">
-          <a class="reading-primary" href="./resumo.html">Ler resumo técnico</a>
-          <a href="./demonstracoes.html">Experimentar demonstrações</a>
+          <a class="reading-primary" href="./demonstracoes.html">Ver demonstrações <span aria-hidden="true">→</span></a>
+          <a href="./resumo.html">Resumo técnico</a>
         </div>
       </div>
-    </section>
-    <section id="projetos" class="projects" aria-labelledby="projetos-titulo">
-      <div class="section-heading">
-        <h2 class="eyebrow" id="projetos-titulo">Seleção de projetos</h2>
-        <span>Explore um projeto</span>
-      </div>
-      <div class="gallery">
-        <a class="project-card feature" data-case="studio" href="#studio" aria-label="Conhecer Studio, imagens, vídeo e captura 3D">
-          <div class="cover studio-cover" aria-hidden="true">
-            <span class="cover-label"><span>Specta</span><span>IA + 3D</span></span>
-            <span class="orbital"><i></i><i></i><i></i><i></i><i></i></span>
-            <span class="cover-word">Studio<span>.</span></span>
+      <a class="project-card feature" data-case="studio" href="#studio" aria-labelledby="destaque-titulo destaque-descricao">
+          <div class="studio-visual">
+            <span class="studio-brand">Specta</span>
+            <span class="studio-art" aria-hidden="true"></span>
+            <h2 id="destaque-titulo">Studio<span aria-hidden="true">.</span></h2>
           </div>
-          <div class="card-body"><div><h3>Studio</h3><p>Imagens, vídeo e captura 3D</p><small class="tech-list">
+          <div class="card-body"><div><p id="destaque-descricao">Do modelo 3D à imagem e ao vídeo de um ambiente.</p><small class="tech-list">
               <span class="tech-label"><img src="./assets/tech/typescript.svg" width="20" height="20" alt="">TypeScript</span>
               <span class="tech-label"><img src="./assets/tech/react-three-fiber.svg" width="20" height="20" alt="">React Three Fiber</span>
               <span class="tech-label"><img src="./assets/tech/threejs.svg" width="20" height="20" alt="">Three.js</span>
-            </small></div><span class="indicator" aria-hidden="true"></span></div>
+            </small></div><span class="indicator" aria-hidden="true">→</span></div>
         </a>
-        <a class="project-card" data-case="specta" href="#specta" aria-label="Conhecer Specta, materiais, orçamentos e apresentações">
-          <div class="cover specta-cover" aria-hidden="true">
-            <span class="cover-label"><span>Specta</span><span>Materiais</span></span>
-            <span class="samples"><i></i><i></i><i></i></span>
-            <span class="cover-word">Specta<span>.</span></span>
-          </div>
-          <div class="card-body"><div><h3>Specta</h3><p>Materiais, orçamentos e apresentações</p><small class="tech-list">
+    </section>
+    <section class="projects" aria-labelledby="projetos-titulo">
+      <h2 class="section-title" id="projetos-titulo">Mais projetos</h2>
+      <div class="gallery">
+        <a class="project-card" data-case="specta" href="#specta" aria-labelledby="card-specta desc-specta">
+          <div class="cover specta-cover" aria-hidden="true"></div>
+          <div class="card-body"><div>
+            <h3 id="card-specta">Specta</h3>
+            <p id="desc-specta">Da escolha dos materiais ao histórico de cada orçamento.</p>
+            <small class="tech-list">
               <span class="tech-label"><img src="./assets/tech/nextjs.svg" width="20" height="20" alt="">Next.js</span>
               <span class="tech-label"><img src="./assets/tech/drizzle.svg" width="20" height="20" alt="">Drizzle ORM</span>
               <span class="tech-label"><img src="./assets/tech/postgresql.svg" width="20" height="20" alt="">PostgreSQL</span>
-            </small></div><span class="indicator" aria-hidden="true"></span></div>
+            </small>
+          </div><span class="indicator" aria-hidden="true">→</span></div>
         </a>
-        <a class="project-card" data-case="agents" href="#agents" aria-label="Conhecer ForFlip Agents, automação pelo WhatsApp">
-          <div class="cover agents-cover" aria-hidden="true">
-            <span class="cover-label"><span>ForFlip</span><span>Automação</span></span>
-            <span class="signals"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-            <span class="cover-word">Agents<span>.</span></span>
-          </div>
-          <div class="card-body"><div><h3>ForFlip Agents</h3><p>Automação pelo WhatsApp</p><small class="tech-list">
+        <a class="project-card" data-case="agents" href="#agents" aria-labelledby="card-agents desc-agents">
+          <div class="cover agents-cover" aria-hidden="true"></div>
+          <div class="card-body"><div>
+            <h3 id="card-agents">ForFlip Agents</h3>
+            <p id="desc-agents">Notas fiscais recebidas pelo WhatsApp viram itens na planilha.</p>
+            <small class="tech-list">
               <span class="tech-label"><img src="./assets/tech/javascript.svg" width="20" height="20" alt="">JavaScript</span>
               <span class="tech-label"><img src="./assets/tech/nodedotjs.svg" width="20" height="20" alt="">Node.js</span>
               <span class="tech-label"><img src="./assets/tech/express.svg" width="20" height="20" alt="">Express</span>
-            </small></div><span class="indicator" aria-hidden="true"></span></div>
+            </small>
+          </div><span class="indicator" aria-hidden="true">→</span></div>
         </a>
-        <a class="project-card property-card" data-case="forflip-website" href="#forflip-website" aria-label="Conhecer ForFlip Website, plataforma imobiliária">
-          <div class="cover property-cover" aria-hidden="true">
-            <span class="cover-label"><span>ForFlip</span><span>Imobiliário</span></span>
-            <span class="facade"><i></i><i></i><i></i></span>
-            <span class="cover-word">Imóveis<span>.</span></span>
-          </div>
-          <div class="card-body"><div><h3>ForFlip Website</h3><p>Busca de imóveis e acompanhamento de projetos</p><small class="tech-list">
+        <a class="project-card" data-case="forflip-website" href="#forflip-website" aria-labelledby="card-forflip-website desc-forflip-website">
+          <div class="cover property-cover" aria-hidden="true"></div>
+          <div class="card-body"><div>
+            <h3 id="card-forflip-website">ForFlip Website</h3>
+            <p id="desc-forflip-website">Busca de imóveis, escolha de acabamentos e acompanhamento da obra.</p>
+            <small class="tech-list">
               <span class="tech-label"><img src="./assets/tech/react.svg" width="20" height="20" alt="">React</span>
               <span class="tech-label"><img src="./assets/tech/vite.svg" width="20" height="20" alt="">Vite</span>
               <span class="tech-label"><img src="./assets/tech/tanstackquery.svg" width="20" height="20" alt="">TanStack Query</span>
-            </small></div><span class="indicator" aria-hidden="true"></span></div>
+            </small>
+          </div><span class="indicator" aria-hidden="true">→</span></div>
         </a>
       </div>
     </section>
-    <section class="cases" aria-label="Detalhes dos projetos">
+    <section class="cases" aria-labelledby="casos-titulo">
+      <div class="case-switcher">
+        <h2 class="section-title" id="casos-titulo">Estudos de caso</h2>
+        <nav class="case-nav" aria-label="Escolher estudo de caso">
+          <a href="#studio">Studio</a>
+          <a href="#specta">Specta</a>
+          <a href="#agents">ForFlip Agents</a>
+          <a href="#forflip-website">ForFlip Website</a>
+        </nav>
+      </div>
       <article class="case" id="studio" tabindex="-1" aria-labelledby="titulo-studio">
         <header class="case-heading"><p class="eyebrow">Studio · Specta</p><h2 id="titulo-studio">Do modelo 3D à apresentação.</h2>
           <dl class="stack">
@@ -115,7 +129,13 @@
         </header>
         <div class="case-body"><p>Quem apresenta um ambiente precisa escolher o que o cliente vai ver. No Studio, o profissional explora o modelo, posiciona a câmera e salva os enquadramentos que melhor explicam o espaço.</p>
           <p>As vistas capturadas servem de referência para criar imagens com IA. O passeio pelo modelo também pode ser gravado em vídeo para mostrar como os ambientes se conectam.</p>
+          <h3>Como reproduzir um enquadramento</h3>
+          <p>O navegador abre o modelo GLB e o React Three Fiber exibe a cena Three.js na interface. A captura registra a posição da câmera, o ponto para o qual ela olha e o campo de visão. Em outra sessão, o profissional seleciona o arquivo novamente e pode restaurar a mesma vista.</p>
+          <h3>Qual versão da imagem fica aprovada?</h3>
+          <p>Enquanto o profissional revisa uma imagem, outra geração pode terminar. A aprovação registra o identificador da versão escolhida. Assim, a apresentação usa a imagem que ele viu, mesmo que uma mais recente já esteja pronta. Repetir a confirmação preserva a mesma escolha.</p>
+          <aside class="case-proof" aria-label="Verificação da câmera"><strong>6 testes de câmera aprovados</strong><p>Um dos cenários restaura a vista, avança os controles por 20 quadros e reaplica o enquadramento cinco vezes. A posição e a orientação permanecem dentro da tolerância do teste.</p><small>Suíte de restauração de câmera · execução local em <time datetime="2026-12-01">1 de dezembro de 2026</time></small></aside>
           <h3>Modelos de IA por etapa</h3>
+          <p>Para gerar a imagem, o servidor prepara a vista e as referências com Sharp e envia o material para o modelo escolhido pela integração com a fal.ai.</p>
           <dl class="model-roles">
             <dt>Imagem e iluminação</dt>
             <dd><strong>Seedream 5 Pro</strong> é o modelo padrão de imagem para novos projetos. Recebe a vista do ambiente e referências de materiais ou produtos. O Studio também o usa para criar uma versão noturna da cena.</dd>
@@ -136,13 +156,7 @@
               <li><strong>Análise opcional de cena.</strong> Na versão de tours, a implementação inclui GPT-6.1 Terra como modelo configurável do diretor de cena.</li>
             </ul>
           </details>
-          <h3>Como reproduzir um enquadramento</h3>
-          <p>Para recriar uma vista, o Studio salva três valores junto à captura: a posição da câmera, o ponto para o qual ela olha e o campo de visão. O React Three Fiber integra a cena Three.js à interface React. Com o modelo aberto, o profissional pode voltar ao mesmo ponto de vista para comparar imagens.</p>
-          <h3>O que roda no navegador</h3>
-          <p>Na importação local, o navegador abre o GLB e captura a vista. Isso dispensa o envio do modelo original para enquadrar a cena, mas exige selecionar o arquivo novamente em outra sessão. Na geração com IA, o servidor prepara as imagens com Sharp e envia as referências ao modelo escolhido por meio da fal.ai.</p>
-          <h3>Um detalhe que virou teste</h3>
-          <p>Depois de um giro com o mouse, os controles de órbita podem continuar movendo a câmera por inércia. Um teste usa uma câmera de perspectiva e os controles do Three.js para verificar que esse movimento residual não desloque uma vista restaurada.</p>
-          <aside class="case-proof" aria-label="Verificação da câmera"><strong>6 testes de câmera aprovados</strong><p>Um dos cenários restaura a vista, avança os controles por 20 quadros e reaplica o enquadramento cinco vezes. A posição e a orientação permanecem dentro da tolerância do teste.</p><small>Suíte de restauração de câmera · execução local em <time datetime="2026-12-01">1 de dezembro de 2026</time></small></aside>
+          <div class="case-footer"><a href="#projetos">Voltar aos projetos</a><a class="next-case" href="#specta">Próximo estudo <strong>Specta <span aria-hidden="true">→</span></strong></a></div>
         </div>
       </article>
       <article class="case" id="specta" tabindex="-1" aria-labelledby="titulo-specta">
@@ -166,9 +180,10 @@
           <h3>Como preservar o preço de uma proposta</h3>
           <p>O preço de catálogo pode mudar depois que o cliente recebe o orçamento. Na emissão, a aplicação salva os itens, as condições comerciais e os totais daquela versão. O comparador usa os valores históricos em centavos. Assim, é possível explicar uma diferença entre propostas mesmo depois de um reajuste no catálogo.</p>
           <h3>Como reconhecer o mesmo item entre versões</h3>
-          <p>Se uma cadeira passar da sala para o escritório, a identidade do item permite reconhecer a mudança de ambiente. O comparador consegue apresentá-la como uma alteração da cadeira. A suíte com o módulo de testes do Node.js cobre essa transferência, o sinal da diferença ao inverter a ordem da comparação e a leitura de versões antigas.</p>
+          <p>Se uma cadeira passar da sala para o escritório, a identidade do item permite reconhecer a mudança de ambiente. O comparador associa as duas entradas à mesma cadeira e indica o que mudou. A suíte de testes do Node.js também cobre a leitura de propostas em formatos antigos.</p>
           <aside class="case-proof" aria-label="Verificação dos orçamentos"><strong>11 testes de comparação aprovados</strong><p>Na transferência de uma cadeira entre ambientes, o comparador registrou uma alteração, zero inclusões e zero remoções. Outro teste confirmou que inverter as versões também inverte o sinal da diferença de valor.</p><small>Suíte do comparador de orçamentos · execução local em <time datetime="2026-12-01">1 de dezembro de 2026</time></small></aside>
           <p class="case-demo"><a href="./demonstracoes.html#orcamento">Experimentar a comparação de orçamentos</a></p>
+          <div class="case-footer"><a href="#projetos">Voltar aos projetos</a><a class="next-case" href="#agents">Próximo estudo <strong>ForFlip Agents <span aria-hidden="true">→</span></strong></a></div>
         </div>
       </article>
       <article class="case" id="agents" tabindex="-1" aria-labelledby="titulo-agents">
@@ -192,6 +207,7 @@
           <h3>Como distinguir um evento repetido de outra foto da nota</h3>
           <p>Um webhook pode entregar a mesma mensagem duas vezes. O núcleo compartilhado pelos agentes mantém em memória os identificadores de eventos recentes. Já o agente fiscal consulta no SQLite a assinatura do arquivo (hash) e a combinação de número da nota e CNPJ do emitente. Essa última comparação ajuda a reconhecer a mesma nota até quando a segunda foto é diferente da primeira.</p>
           <p class="case-demo"><a href="./demonstracoes.html#reenvios">Simular o reenvio de uma nota fiscal</a></p>
+          <div class="case-footer"><a href="#projetos">Voltar aos projetos</a><a class="next-case" href="#forflip-website">Próximo estudo <strong>ForFlip Website <span aria-hidden="true">→</span></strong></a></div>
         </div>
       </article>
       <article class="case" id="forflip-website" tabindex="-1" aria-labelledby="titulo-forflip-website">
@@ -219,8 +235,10 @@
           <p>O visitante pode copiar uma busca de dois quartos em um bairro e enviar o endereço a outra pessoa. A página lê os critérios da URL e filtra os anúncios no navegador. Isso torna a seleção compartilhável e funciona enquanto o conjunto de imóveis retornado cabe no cliente.</p>
           <h3>Como o acompanhamento carrega os dados</h3>
           <p>A tela usa o identificador do link para consultar as etapas da obra via Supabase. O TanStack Query associa o resultado àquele link, mantendo o cache de cada acompanhamento separado. Busca, ficha do imóvel e acompanhamento também são carregados sob demanda com React.lazy e Suspense.</p>
-          <h3>O que acontece ao abrir um imóvel indisponível</h3>
-          <p>Há cenários de ponta a ponta com Playwright para imóveis privados e inexistentes. Eles verificam a mensagem de indisponibilidade apresentada ao visitante nos dois casos.</p>
+          <h3>Quando o catálogo muda durante a escolha</h3>
+          <p>O comprador escolhe acabamentos por ambiente e categoria. Se um item salvo no rascunho perde a correspondência com o catálogo, a tela mantém a escolha visível para revisão e bloqueia a finalização. A seleção aparece como confirmada quando o servidor aceita a operação.</p>
+          <aside class="case-proof"><strong>O que os testes cobrem</strong><p>Há cenários para recuperar escolhas de um rascunho antigo. Na área pública, testes de ponta a ponta com Playwright verificam a mensagem exibida ao abrir um imóvel privado ou inexistente.</p></aside>
+          <div class="case-footer"><a href="#projetos">Voltar aos projetos</a><a class="next-case" href="#studio">Próximo estudo <strong>Studio <span aria-hidden="true">→</span></strong></a></div>
         </div>
       </article>
     </section>

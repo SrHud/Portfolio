@@ -4,22 +4,38 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Resumo técnico de Hudson Abrantes. Quatro projetos de software com decisões de arquitetura, exemplos interativos e comportamentos cobertos por testes.">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="canonical" href="https://srhud.github.io/Portfolio/resumo.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://srhud.github.io/Portfolio/resumo.html">
+  <meta property="og:title" content="Hudson Abrantes · Resumo técnico">
+  <meta property="og:description" content="Quatro projetos com tecnologias, decisões de engenharia e exemplos de testes. Inclui uma versão de uma página em PDF.">
+  <meta property="og:image" content="https://srhud.github.io/Portfolio/assets/portfolio-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hudson Abrantes. Aplicações web, automação e 3D. Ilustração de uma sala em maquete.">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Hudson Abrantes · Resumo técnico</title>
   <link rel="stylesheet" href="./resumo.css">
 </head>
 <body>
+  <a class="skip-link" href="#principal">Ir ao conteúdo</a>
   <header class="topbar wrap">
-    <a class="brand" href="./index.html" aria-label="Portfólio de Hudson Abrantes"><b aria-hidden="true">h.</b> Portfólio</a>
-    <nav aria-label="Opções do resumo">
-      <a href="./hudson-abrantes-resumo-tecnico.pdf" download>Baixar PDF</a>
-      <button type="button" hidden id="print-button">Imprimir</button>
+    <a class="brand" href="./" aria-label="Hudson Abrantes, portfólio"><b aria-hidden="true">h.</b><span>Hudson Abrantes<small>@SrHud</small></span></a>
+    <nav aria-label="Navegação principal">
+      <a href="./#projetos">Projetos</a><a href="./demonstracoes.html">Demonstrações</a><a href="./resumo.html" aria-current="page">Resumo técnico</a><a href="https://github.com/SrHud">GitHub</a>
     </nav>
   </header>
-  <main class="wrap">
+  <main class="wrap" id="principal">
     <section class="intro" aria-labelledby="nome">
       <p class="eyebrow">Resumo técnico</p>
       <h1 id="nome">Hudson Abrantes</h1>
       <p>Desenvolvimento de aplicações web e automações em TypeScript e JavaScript. Nos projetos de arquitetura e imóveis, o trabalho envolve cenas 3D no navegador, histórico de dados comerciais e integração de serviços de IA.</p>
+      <div class="summary-actions">
+        <a href="./hudson-abrantes-resumo-tecnico.pdf" download>Baixar PDF <span aria-hidden="true">↓</span></a>
+        <button type="button" hidden id="print-button">Imprimir</button>
+      </div>
     </section>
     <section aria-labelledby="trabalhos">
       <h2 id="trabalhos">Decisões de engenharia por projeto</h2>

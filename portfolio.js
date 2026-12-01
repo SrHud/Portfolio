@@ -1,15 +1,15 @@
-const cards = [...document.querySelectorAll(".project-card[data-case]")];
+const selectors = [...document.querySelectorAll(".project-card[data-case], .case-nav a")];
 const articles = [...document.querySelectorAll(".case[id]")];
 
 function selectProject(id) {
   for (const article of articles) {
     article.hidden = article.id !== id;
   }
-  for (const card of cards) {
-    if (card.dataset.case === id) {
-      card.setAttribute("aria-current", "true");
+  for (const link of selectors) {
+    if (link.hash === "#" + id) {
+      link.setAttribute("aria-current", "true");
     } else {
-      card.removeAttribute("aria-current");
+      link.removeAttribute("aria-current");
     }
   }
 }
@@ -20,11 +20,11 @@ function projectInAddress() {
 
 selectProject((projectInAddress() || articles[0]).id);
 
-for (const card of cards) {
-  card.addEventListener("click", event => {
+for (const link of [...selectors, ...document.querySelectorAll(".next-case")]) {
+  link.addEventListener("click", event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     // Make the destination visible before the browser follows the fragment.
-    selectProject(card.dataset.case);
+    selectProject(link.hash.slice(1));
   });
 }
 

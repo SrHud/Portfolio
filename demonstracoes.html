@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9faf7">
   <meta name="description" content="Experimente o histórico de preços de um orçamento e o reconhecimento de notas reenviadas em duas demonstrações do portfólio de Hudson Abrantes.">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="canonical" href="https://srhud.github.io/Portfolio/demonstracoes.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://srhud.github.io/Portfolio/demonstracoes.html">
+  <meta property="og:title" content="Hudson Abrantes · Demonstrações">
+  <meta property="og:description" content="Experimente o histórico de preços de um orçamento e o reconhecimento de notas fiscais reenviadas.">
+  <meta property="og:image" content="https://srhud.github.io/Portfolio/assets/portfolio-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hudson Abrantes. Aplicações web, automação e 3D. Ilustração de uma sala em maquete.">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Demonstrações de engenharia · Hudson Abrantes</title>
   <link rel="stylesheet" href="./portfolio.css">
   <link rel="stylesheet" href="./demonstracoes.css">
@@ -17,19 +29,22 @@
       <span class="monogram" aria-hidden="true">h.</span>
       <span>Hudson Abrantes<small>@SrHud</small></span>
     </a>
-    <a class="return-link" href="./#projetos">Portfólio</a>
+    <nav class="section-nav" aria-label="Navegação principal">
+      <a href="./#projetos">Projetos</a><a href="./demonstracoes.html" aria-current="page">Demonstrações</a><a href="./resumo.html">Resumo técnico</a><a href="https://github.com/SrHud">GitHub</a>
+    </nav>
   </header>
   <main class="frame" id="principal">
     <section class="lab-intro" aria-labelledby="titulo">
-      <h1 id="titulo">Demonstrações de engenharia</h1>
-      <p>Altere um orçamento ou reenvie uma nota para ver como cada regra afeta o resultado. Estas simulações foram criadas para o portfólio, usam dados fictícios e rodam no navegador.</p>
-      <div class="lab-links"><a href="#orcamento">Comparar orçamentos</a><a href="#reenvios">Testar reenvios</a></div>
+      <h1 id="titulo">Demonstrações</h1>
+      <div class="lab-guide"><p>Compare versões de um orçamento ou acompanhe uma nota fiscal reenviada. As duas simulações usam dados fictícios e rodam no seu navegador.</p>
+        <div class="lab-links"><a href="#orcamento">Orçamentos</a><a href="#reenvios">Reenvios de notas</a></div>
+      </div>
     </section>
     <noscript><p class="js-note">Ative o JavaScript para alterar as simulações. Os exemplos iniciais e os links dos projetos continuam disponíveis.</p></noscript>
     <section class="lab" id="orcamento" aria-labelledby="titulo-orcamento">
       <header class="lab-header">
         <p class="eyebrow">Specta</p>
-        <h2 id="titulo-orcamento">O que muda depois que um orçamento é emitido?</h2>
+        <h2 id="titulo-orcamento">Compare duas versões de um orçamento.</h2>
         <p>A proposta original inclui duas cadeiras de R$ 320,00 para a sala. Simule a próxima versão com o preço atual do catálogo e compare com o que o cliente recebeu.</p>
       </header>
       <div class="lab-panel">
@@ -71,7 +86,7 @@
     <section class="lab" id="reenvios" aria-labelledby="titulo-reenvios">
       <header class="lab-header">
         <p class="eyebrow">ForFlip Agents</p>
-        <h2 id="titulo-reenvios">Quando um reenvio vira outro lançamento?</h2>
+        <h2 id="titulo-reenvios">Reenvie uma nota fiscal.</h2>
         <p>Uma nota já chegou à planilha de exemplo. Escolha o que chega em seguida e observe qual verificação decide se o agente deve criar uma linha.</p>
       </header>
       <div class="lab-panel">
