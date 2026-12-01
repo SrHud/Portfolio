@@ -184,15 +184,18 @@
         </header>
         <div class="case-body"><p>No Specta, o arquiteto escolhe os produtos no catálogo e especifica os acabamentos de cada ambiente. No Studio da própria plataforma, pode usar fotos dos materiais e das peças como referência para criar renders do projeto.</p>
           <p>Ao apresentar uma sala, por exemplo, o arquiteto mostra ao cliente como a madeira da mesa combina com o tecido do sofá. O cliente pode comentar a imagem na galeria e indicar exatamente o que gostaria de ajustar.</p>
+          <figure class="case-figure">
+            <img src="./assets/specta-materiais-render.webp"
+              srcset="./assets/specta-materiais-render-640.webp 640w, ./assets/specta-materiais-render.webp 1200w"
+              sizes="(max-width: 43.75em) calc(100vw - 2rem), (max-width: 70em) 54vw, 600px"
+              width="1200" height="600" loading="lazy" decoding="async" alt="À esquerda, amostras de carvalho e tecido verde-sálvia. À direita, uma sala com mesa de centro na mesma madeira e sofá nesse tecido.">
+            <figcaption>Com as amostras ao lado do render ilustrativo, o cliente pode comparar a textura e a cor de cada material com a sua aplicação na sala.</figcaption>
+          </figure>
           <p class="case-demo"><a href="#studio">Ver como o Studio cria os renders</a></p>
           <h3>Como preservar o preço de uma proposta</h3>
           <p>O preço de catálogo pode mudar depois que o cliente recebe o orçamento. Na emissão, a aplicação salva os itens, as condições comerciais e os totais daquela versão. O comparador usa os valores históricos em centavos. Assim, é possível explicar uma diferença entre propostas mesmo depois de um reajuste no catálogo.</p>
           <h3>Como reconhecer o mesmo item entre versões</h3>
           <p>O comparador usa o identificador do item para encontrá-lo nas duas versões, mesmo quando o ambiente muda. A suíte de testes do Node.js também cobre a leitura de propostas em formatos antigos.</p>
-          <figure class="case-figure">
-            <img src="./assets/specta-cadeira-ambientes.svg" width="640" height="300" loading="lazy" decoding="async" alt="A cadeira de encosto terracota aparece primeiro junto ao sofá da sala e depois junto à mesa do escritório.">
-            <figcaption>A cadeira CAD-01 mudou da sala para o escritório. Ao comparar os orçamentos, o arquiteto vê uma única alteração de ambiente.</figcaption>
-          </figure>
           <aside class="case-proof" aria-label="Verificação dos orçamentos"><strong>11 testes de comparação aprovados</strong><p>Na transferência de uma cadeira entre ambientes, o comparador registrou uma alteração, zero inclusões e zero remoções. Outro teste confirmou que inverter as versões também inverte o sinal da diferença de valor.</p><small>Suíte do comparador de orçamentos · execução local em <time datetime="2026-12-01">1 de dezembro de 2026</time></small></aside>
           <p class="case-demo"><a href="./demonstracoes.html#orcamento">Experimentar a comparação de orçamentos</a></p>
           <div class="case-footer"><a href="#projetos">Voltar aos projetos</a><a class="next-case" href="#agents">Próximo estudo <strong>ForFlip Agents <span aria-hidden="true">→</span></strong></a></div>

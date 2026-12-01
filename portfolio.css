@@ -75,7 +75,7 @@ nav a:hover, .end a:hover { color: var(--accent); text-decoration: underline; }
 }
 .project-card:hover, .project-card:focus-visible { border-color: var(--selected); box-shadow: 0 5px 15px #172e1b10; }
 .cover { height: clamp(6.5rem, 10.5vw, 8rem); background-position: calc(50% - 2.4rem) center; background-repeat: no-repeat; background-size: auto 94%; border-bottom: 1px solid var(--line); }
-.specta-cover { background-color: #e5e9dc; background-image: url('./assets/specta-materiais.svg'); }
+.gallery .specta-cover { background: #e5e9dc url('./assets/specta-materiais-render-640.webp') center / cover no-repeat; }
 .agents-cover { background-color: #deeae6; background-image: url('./assets/agents-documentos.svg'); }
 .property-cover { background-color: #f0e4d8; background-image: url('./assets/forflip-imoveis.svg'); }
 .card-body { display: flex; align-items: flex-start; justify-content: space-between; gap: .6rem; padding: 1.05rem 1rem; flex: 1; }
@@ -208,6 +208,7 @@ nav a:hover, .end a:hover { color: var(--accent); text-decoration: underline; }
   .gallery { grid-template-columns: 1fr; gap: .65rem; }
   .gallery .project-card { display: grid; grid-template-columns: minmax(5.7rem, .33fr) minmax(0, 1fr); }
   .cover { height: auto; min-height: 6.75rem; border: 0; border-right: 1px solid var(--line); background-size: 210% auto; background-position: 74% center; }
+  .gallery .specta-cover { background-position: 19% center; }
   .feature .card-body { position: relative; }
   .feature .card-body p { padding-inline-end: 1.9rem; }
   .feature .indicator { position: absolute; top: .9rem; right: .8rem; }
@@ -257,6 +258,7 @@ nav a:hover, .end a:hover { color: var(--accent); text-decoration: underline; }
 @media screen and (max-width: 18em) {
   .gallery .project-card { display: flex; }
   .gallery .cover { height: 80px; min-height: 0; border: 0; border-bottom: 1px solid var(--line); background-size: auto 100%; background-position: calc(50% - 27px) center; }
+  .gallery .specta-cover { background-size: cover; background-position: center; }
   .intro .reading-primary { max-width: 100%; padding-inline: .65rem; gap: .45rem; }
   .feature .card-body { padding: .7rem; overflow-wrap: anywhere; }
   .feature .card-body p { padding: 0; }
