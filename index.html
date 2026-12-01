@@ -101,7 +101,7 @@
           <div class="cover financial-cover" aria-hidden="true"></div>
           <div class="card-body"><div>
             <h3 id="card-financial-app">Financial App</h3>
-            <p id="desc-financial-app">Contas e metas pessoais, com o orçamento e os gastos do mês por categoria.</p>
+            <p id="desc-financial-app">Orçamento, metas e uma carteira de cripto com cotações em reais e dólares.</p>
             <small class="tech-list">
               <span class="tech-label"><img src="./assets/tech/react.svg" width="20" height="20" alt="">React</span>
               <span class="tech-label"><img src="./assets/tech/python.svg" width="20" height="20" alt="">Python</span>
@@ -301,7 +301,7 @@
         </div>
       </article>
       <article class="case" id="financial-app" tabindex="-1" aria-labelledby="titulo-financial-app">
-        <header class="case-heading"><p class="eyebrow">Financial App · Finanças pessoais</p><h2 id="titulo-financial-app">Para onde foi o dinheiro do mês?</h2>
+        <header class="case-heading"><p class="eyebrow">Financial App · Finanças pessoais</p><h2 id="titulo-financial-app">Do orçamento mensal à carteira de investimentos.</h2>
           <dl class="stack">
             <dt>Interface e gráficos</dt><dd class="tech-list">
               <span class="tech-label"><img src="./assets/tech/javascript.svg" width="20" height="20" alt="">JavaScript</span>
@@ -319,7 +319,24 @@
             </dd>
           </dl>
         </header>
-        <div class="case-body"><p>O Financial App reúne as contas de uma pessoa para mostrar quanto entrou, quanto foi gasto e quanto ainda cabe no orçamento do mês. Os lançamentos podem ser registrados à mão ou importados de um arquivo CSV no formato do aplicativo.</p>
+        <div class="case-body"><p>O Financial App reúne o orçamento do mês e os investimentos da pessoa. Ela pode registrar receitas e despesas à mão ou por CSV, acompanhar metas e comparar o valor pago pelas criptomoedas com o valor da carteira na última consulta.</p>
+          <h3>Quanto vale a carteira de cripto em reais?</h3>
+          <p>Em <strong>Nova Compra</strong>, a pessoa registra o ativo, a data, a quantidade e o preço pago por unidade em dólares. Ao abrir a carteira ou após registrar ou excluir uma compra, a aplicação consulta duas fontes. A <strong>DefiLlama</strong> fornece os preços das criptomoedas em dólares, e a <strong>AwesomeAPI</strong> fornece o câmbio do dólar para o real. Se há dois lotes de ETH, a API em Python busca o preço do ativo uma vez e a carteira o aplica aos dois.</p>
+          <figure class="case-figure">
+            <img src="./assets/financial-investimentos.webp"
+              srcset="./assets/financial-investimentos-640.webp 640w, ./assets/financial-investimentos.webp 1200w"
+              sizes="(max-width: 43.75em) calc(100vw - 2rem), (max-width: 70em) 54vw, 600px"
+              width="1200" height="600" loading="lazy" decoding="async" alt="O símbolo do Ethereum ligado ao dólar e ao real ilustra as duas etapas da cotação.">
+            <figcaption>
+              <strong>Quanto valem 0,5 ETH? Exemplo com cotações fictícias.</strong>
+              <dl class="investment-quote">
+                <div><dt>Preço de 1 ETH</dt><dd>US$ 2.000</dd></div>
+                <div><dt>Câmbio de US$ 1</dt><dd>R$ 5</dd></div>
+                <div><dt>Valor de 0,5 ETH</dt><dd>R$ 5.000</dd></div>
+              </dl>
+            </figcaption>
+          </figure>
+          <p>Em um teste com essas cotações simuladas, o lote comprado por US$ 800 passou a valer US$ 1.000. Ao trocar a moeda da tela, a diferença de US$ 200 apareceu como R$ 1.000. A carteira usa o câmbio da consulta para converter tanto o custo de compra quanto o valor de mercado.</p>
           <h3>Dos lançamentos ao orçamento</h3>
           <p>Uma compra de R$ 80 e outra de R$ 120, ambas em alimentação, aparecem como R$ 200 nessa categoria. Se o limite do mês for R$ 500, o orçamento mostra 40% usado e R$ 300 disponíveis. Despesas anuladas ficam fora da soma.</p>
           <figure class="case-figure">
