@@ -52,7 +52,8 @@
 .restart { border: 0; background: none; padding: .4rem 0 .4rem .6rem; font-size: .85rem; color: var(--accent); text-decoration: underline; text-underline-offset: .23em; cursor: pointer; }
 .js-note { margin: 0 0 1rem; }
 @media (max-width: 820px) {
-  .lab-intro { grid-template-columns: 1fr; gap: .8rem; }
+  .lab-intro { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .lab-intro h1 { hyphens: manual; overflow-wrap: anywhere; }
   .lab { display: flex; flex-direction: column; align-items: stretch; }
   .lab-header h2 { max-width: 28ch; }
 }
@@ -67,4 +68,34 @@
   .controls-grid > label:first-child { grid-column: 1 / -1; }
   .lab-intro { padding-top: 2.35rem; }
   .comparison { font-size: .86rem; }
+}
+@media screen and (max-width: 55em) {
+  .return-link { display: inline-flex; align-items: center; min-height: 44px; }
+  .lab-panel { container-type: inline-size; }
+  .lab-header, .lab-guide, .history-head, .lab-result { overflow-wrap: anywhere; }
+}
+@media screen and (max-width: 21em) {
+  .masthead .section-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: 0 .4rem; }
+  .masthead .section-nav a { min-height: 44px; overflow-wrap: anywhere; }
+}
+@container (min-width: 15em) and (max-width: 19em) {
+  .comparison thead th:first-child { width: 33%; }
+  .comparison thead th:last-child { width: 37%; }
+  .comparison thead th:last-child, .comparison td:last-child { padding-inline-end: .35rem; }
+  .comparison-total td { white-space: nowrap; }
+}
+@container (max-width: 15em) {
+  .controls-grid, .send-grid { grid-template-columns: minmax(0, 1fr); }
+  .history-head { flex-wrap: wrap; }
+  .comparison, .comparison tbody { display: block; }
+  .comparison { position: relative; }
+  .comparison caption { display: block; }
+  .comparison thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .comparison tr { display: grid; }
+  .comparison tbody th { font-weight: 600; }
+  .comparison tbody td:not(:first-child) { text-align: left; border: 0; padding: .35rem .32rem; }
+  .comparison tbody td::before { display: block; color: var(--quiet); font-size: .82em; font-weight: 400; }
+  .comparison tbody td:nth-child(2)::before { content: "Proposta emitida" / ""; }
+  .comparison tbody td:nth-child(3)::before { content: "Próxima versão" / ""; }
+  .comparison-total > td { white-space: normal; overflow-wrap: normal; }
 }

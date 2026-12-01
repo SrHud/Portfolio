@@ -80,12 +80,18 @@ footer { flex-wrap: wrap; border-top: 1px solid var(--line); font-size: .88rem; 
   .summary-actions { margin-top: .35rem; }
 }
 @media screen and (max-width: 44rem) {
-  .wrap { width: calc(100% - 2rem); }
+  .wrap { width: calc(100% - min(2rem, 32px)); }
   .topbar { flex-wrap: wrap; align-content: center; gap: .3rem; padding: .85rem 0 .15rem; }
   .topbar nav { width: 100%; justify-content: space-between; gap: .15rem .4rem; }
   .topbar nav a { font-size: .81rem; }
   section[aria-labelledby="trabalhos"] { grid-template-columns: minmax(0,1fr); }
+  .intro { padding-inline: min(1.5rem, 6.7vw); }
+  .intro h1 { font-size: clamp(2rem, 1.6rem + 5vw, 4.6rem); }
+  main, footer { overflow-wrap: anywhere; }
   .intro > p:not(.eyebrow) { font-size: 1rem; }
+}
+@media screen and (max-width: 21em) {
+  .topbar nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); justify-items: start; }
 }
 @page { size: A4 portrait; margin: 15mm 16mm; }
 @media print {

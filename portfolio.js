@@ -1,5 +1,15 @@
 const selectors = [...document.querySelectorAll(".project-card[data-case], .case-nav a")];
 const articles = [...document.querySelectorAll(".case[id]")];
+const caseNav = document.querySelector(".case-switcher");
+
+function measureCaseNav() {
+  caseNav.parentElement.style.setProperty("--case-nav-height", caseNav.offsetHeight + "px");
+}
+
+measureCaseNav();
+if ("ResizeObserver" in window) {
+  new ResizeObserver(measureCaseNav).observe(caseNav);
+}
 
 function selectProject(id) {
   for (const article of articles) {
