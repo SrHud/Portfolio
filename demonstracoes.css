@@ -1,3 +1,8 @@
+@media screen {
+  :root {
+    background-image: linear-gradient(94deg, var(--paper) 8%, color-mix(in srgb, var(--paper) 92%, var(--accent)));
+  }
+}
 .masthead .section-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem clamp(.75rem, 2vw, 1.65rem); }
 .masthead .section-nav a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .4rem 0; color: var(--quiet); font-size: .88rem; text-decoration: none; }
 .masthead .section-nav a:hover, .masthead .section-nav [aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: .4em; }
