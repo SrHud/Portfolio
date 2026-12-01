@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9faf7">
-  <meta name="description" content="Conheça a engenharia dos projetos de Hudson Abrantes, da captura 3D com Three.js e React ao versionamento de orçamentos e à automação de notas fiscais com Node.js.">
+  <meta name="description" content="Conheça os projetos de Hudson Abrantes em 3D, arquitetura, gestão de obras, automação de notas fiscais e finanças pessoais, com exemplos e decisões de engenharia.">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="canonical" href="https://srhud.github.io/Portfolio/">
   <meta property="og:type" content="website">
@@ -39,7 +39,7 @@
     <section class="intro" id="projetos" aria-labelledby="intro-titulo">
       <div class="intro-copy">
         <h1 id="intro-titulo">Aplicações web,<br><em>automação e 3D.</em></h1>
-        <p>Crio aplicações em TypeScript e JavaScript para visualizar ambientes, acompanhar obras e transformar notas fiscais em planilhas.</p>
+        <p>Crio aplicações para visualizar ambientes em 3D, acompanhar obras, automatizar a leitura de notas fiscais e organizar as finanças do mês.</p>
         <div class="reading-links">
           <a class="reading-primary" href="./demonstracoes.html">Ver demonstrações <span aria-hidden="true">→</span></a>
           <a href="./resumo.html">Resumo técnico</a>
@@ -97,6 +97,18 @@
             </small>
           </div><span class="indicator" aria-hidden="true">→</span></div>
         </a>
+        <a class="project-card" data-case="financial-app" href="#financial-app" aria-labelledby="card-financial-app desc-financial-app">
+          <div class="cover financial-cover" aria-hidden="true"></div>
+          <div class="card-body"><div>
+            <h3 id="card-financial-app">Financial App</h3>
+            <p id="desc-financial-app">Contas e metas pessoais, com o orçamento e os gastos do mês por categoria.</p>
+            <small class="tech-list">
+              <span class="tech-label"><img src="./assets/tech/react.svg" width="20" height="20" alt="">React</span>
+              <span class="tech-label"><img src="./assets/tech/python.svg" width="20" height="20" alt="">Python</span>
+              <span class="tech-label"><img src="./assets/tech/flask.svg" width="20" height="20" alt="">Flask</span>
+            </small>
+          </div><span class="indicator" aria-hidden="true">→</span></div>
+        </a>
       </div>
     </section>
     <section class="cases" aria-labelledby="casos-titulo">
@@ -107,6 +119,7 @@
           <a href="#specta">Specta</a>
           <a href="#agents">ForFlip Agents</a>
           <a href="#forflip-website">ForFlip Website</a>
+          <a href="#financial-app">Financial App</a>
         </nav>
       </div>
       <article class="case" id="studio" tabindex="-1" aria-labelledby="titulo-studio">
@@ -284,6 +297,52 @@
           <p>A tela usa o identificador do link para consultar as etapas da obra via Supabase. O TanStack Query associa o resultado àquele link, mantendo o cache de cada acompanhamento separado. Busca, ficha do imóvel e acompanhamento também são carregados sob demanda com React.lazy e Suspense.</p>
           <aside class="case-proof"><strong>O que os testes cobrem</strong><p>Há cenários para recuperar escolhas de um rascunho antigo. Na área pública, testes de ponta a ponta com Playwright verificam a mensagem exibida ao abrir um imóvel privado ou inexistente.</p></aside>
           <p class="case-demo"><a href="https://forflip.com.br/">Visitar o site da ForFlip</a></p>
+          <div class="case-footer"><a href="#projetos">Voltar aos projetos</a><a class="next-case" href="#financial-app">Próximo estudo <strong>Financial App <span aria-hidden="true">→</span></strong></a></div>
+        </div>
+      </article>
+      <article class="case" id="financial-app" tabindex="-1" aria-labelledby="titulo-financial-app">
+        <header class="case-heading"><p class="eyebrow">Financial App · Finanças pessoais</p><h2 id="titulo-financial-app">Para onde foi o dinheiro do mês?</h2>
+          <dl class="stack">
+            <dt>Interface e gráficos</dt><dd class="tech-list">
+              <span class="tech-label"><img src="./assets/tech/javascript.svg" width="20" height="20" alt="">JavaScript</span>
+              <span class="tech-label"><img src="./assets/tech/react.svg" width="20" height="20" alt="">React 18</span>
+              <span class="tech-label"><img src="./assets/tech/recharts.svg" width="20" height="20" alt="">Recharts</span>
+              <span class="tech-label"><img src="./assets/tech/vite.svg" width="20" height="20" alt="">Vite</span>
+            </dd>
+            <dt>API</dt><dd class="tech-list">
+              <span class="tech-label"><img src="./assets/tech/python.svg" width="20" height="20" alt="">Python</span>
+              <span class="tech-label"><img src="./assets/tech/flask.svg" width="20" height="20" alt="">Flask</span>
+            </dd>
+            <dt>Dados</dt><dd class="tech-list">
+              <span class="tech-label"><img src="./assets/tech/sqlalchemy.svg" width="20" height="20" alt="">SQLAlchemy</span>
+              <span class="tech-label"><img src="./assets/tech/sqlite.svg" width="20" height="20" alt="">SQLite</span>
+            </dd>
+          </dl>
+        </header>
+        <div class="case-body"><p>O Financial App reúne as contas de uma pessoa para mostrar quanto entrou, quanto foi gasto e quanto ainda cabe no orçamento do mês. Os lançamentos podem ser registrados à mão ou importados de um arquivo CSV no formato do aplicativo.</p>
+          <h3>Dos lançamentos ao orçamento</h3>
+          <p>Uma compra de R$ 80 e outra de R$ 120, ambas em alimentação, aparecem como R$ 200 nessa categoria. Se o limite do mês for R$ 500, o orçamento mostra 40% usado e R$ 300 disponíveis. Despesas anuladas ficam fora da soma.</p>
+          <figure class="case-figure">
+            <img src="./assets/financial-categorias.webp"
+              srcset="./assets/financial-categorias-640.webp 640w, ./assets/financial-categorias.webp 1200w"
+              sizes="(max-width: 43.75em) calc(100vw - 2rem), (max-width: 70em) 54vw, 600px"
+              width="1200" height="600" loading="lazy" decoding="async" alt="Um gráfico circular feito de papel ao lado de comprovantes de compra.">
+            <figcaption>Cada fatia representa uma categoria. No painel, o tamanho da fatia acompanha a participação daquela categoria nas despesas do mês.</figcaption>
+          </figure>
+          <h3>Como acompanhar o mês e as metas</h3>
+          <p>O relatório mostra como o dinheiro que entrou se dividiu entre as categorias e quanto sobrou. No diagrama de fluxo, chamado Sankey, a largura de cada faixa acompanha o valor que ela representa.</p>
+          <figure class="case-figure">
+            <img src="./assets/financial-fluxo.webp" width="1396" height="952" loading="lazy" decoding="async" alt="Tela do relatório Fluxo de Dinheiro. A maior faixa vai para moradia, seguida de alimentação, sobra e transporte.">
+            <figcaption>Captura do aplicativo com dados fictícios. Dos R$ 3.000 de receita, R$ 1.200 foram para moradia, R$ 800 para alimentação e R$ 400 para transporte. Restaram R$ 600. <a class="figure-zoom" href="./assets/financial-fluxo.webp">Ampliar a captura</a></figcaption>
+          </figure>
+          <p>Em outro gráfico, uma linha tracejada projeta o saldo dos próximos três meses a partir da média de receitas menos despesas dos três meses anteriores ao mês selecionado. Em <strong>Metas</strong>, a pessoa define quanto quer juntar e registra contribuições para acompanhar o progresso.</p>
+          <h3>O que acontece ao transferir entre contas</h3>
+          <p>Mover R$ 200 da conta corrente para a poupança muda os dois saldos, mas o dinheiro continua sendo da mesma pessoa. A API guarda a origem e o destino em um único lançamento. Quando a transferência é compensada, o cálculo subtrai o valor de uma conta e o soma à outra. O relatório mensal conta receitas e despesas separadamente.</p>
+          <figure class="case-figure">
+            <img src="./assets/financial-transferencia.svg" width="640" height="320" loading="lazy" decoding="async" alt="Após transferir R$ 200, a conta A passa de R$ 800 para R$ 600 e a conta B passa de R$ 200 para R$ 400.">
+            <figcaption>Neste exemplo fictício, as duas contas somam R$ 1.000 antes e depois da transferência. A movimentação acrescenta zero às receitas e às despesas do mês.</figcaption>
+          </figure>
+          <aside class="case-proof"><strong>Como a regra foi verificada</strong><p>Um teste local chamou a API Flask com duas contas fictícias em SQLite e reproduziu os saldos da ilustração. Em outro cenário, uma despesa de R$ 50 consumiu 25% de um limite de R$ 200, mesmo com uma despesa anulada e outra do mês anterior registradas na mesma categoria.</p><small>Verificação da API com dados fictícios · <time datetime="2026-12-01">1 de dezembro de 2026</time></small></aside>
           <div class="case-footer"><a href="#projetos">Voltar aos projetos</a><a class="next-case" href="#studio">Próximo estudo <strong>Studio <span aria-hidden="true">→</span></strong></a></div>
         </div>
       </article>

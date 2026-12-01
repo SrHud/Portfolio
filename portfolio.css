@@ -61,7 +61,7 @@ nav a:hover, .end a:hover { color: var(--accent); text-decoration: underline; }
 .reading-primary:hover { box-shadow: inset 0 0 0 2px var(--selected); }
 .section-title { font-size: 1.38rem; letter-spacing: -.035em; line-height: 1.2; font-weight: 600; }
 .projects .section-title { margin-bottom: 1rem; }
-.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
 .project-card {
   display: flex;
   flex-direction: column;
@@ -76,6 +76,7 @@ nav a:hover, .end a:hover { color: var(--accent); text-decoration: underline; }
 .project-card:hover, .project-card:focus-visible { border-color: var(--selected); box-shadow: 0 5px 15px #172e1b10; }
 .cover { height: clamp(6.5rem, 10.5vw, 8rem); background-position: calc(50% - 2.4rem) center; background-repeat: no-repeat; background-size: auto 94%; border-bottom: 1px solid var(--line); }
 .gallery .specta-cover { background: #e5e9dc url('./assets/specta-materiais-render-640.webp') center / cover no-repeat; }
+.gallery .financial-cover { background: #f0e9db url('./assets/financial-categorias-640.webp') center / cover no-repeat; }
 .agents-cover { background-color: #deeae6; background-image: url('./assets/agents-documentos.svg'); }
 .property-cover { background-color: #f0e4d8; background-image: url('./assets/forflip-imoveis.svg'); }
 .card-body { display: flex; align-items: flex-start; justify-content: space-between; gap: .6rem; padding: 1.05rem 1rem; flex: 1; }
@@ -147,6 +148,7 @@ nav a:hover, .end a:hover { color: var(--accent); text-decoration: underline; }
 }
 .case-figure img { display: block; width: 100%; height: auto; }
 .case-figure figcaption { padding: .78rem 1rem; border-top: 1px solid var(--line); color: var(--quiet); font-size: .93rem; line-height: 1.5; }
+.figure-zoom { display: flex; align-items: center; width: fit-content; min-height: 44px; color: var(--accent); text-underline-offset: .18em; }
 .obra-quadro { padding: .85rem clamp(.55rem, 2vw, 1rem); }
 .obra-cronograma { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: .88rem; line-height: 1.35; overflow-wrap: anywhere; }
 .obra-cronograma caption { text-align: left; font-weight: 600; margin-bottom: .55rem; }
@@ -210,6 +212,9 @@ nav a:hover, .end a:hover { color: var(--accent); text-decoration: underline; }
 .model-options ul { margin: 0 0 .85rem; padding-inline-start: 1.2rem; }
 .model-options li + li { margin-top: .55rem; }
 .end { min-height: 5rem; border-top: 1px solid var(--line); color: var(--quiet); font-size: .875rem; }
+@media (min-width: 43.76em) and (max-width: 62em) {
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 56.25em) and (min-width: 43.76em) {
   .intro { gap: 1.5rem; }
   .intro h1 { font-size: clamp(2.3rem, 4.7vw, 3rem); }
@@ -232,6 +237,7 @@ nav a:hover, .end a:hover { color: var(--accent); text-decoration: underline; }
   .gallery .project-card { display: grid; grid-template-columns: minmax(5.7rem, .33fr) minmax(0, 1fr); }
   .cover { height: auto; min-height: 6.75rem; border: 0; border-right: 1px solid var(--line); background-size: 210% auto; background-position: 74% center; }
   .gallery .specta-cover { background-position: 19% center; }
+  .gallery .financial-cover { background-position: 32% center; }
   .feature .card-body { position: relative; }
   .feature .card-body p { padding-inline-end: 1.9rem; }
   .feature .indicator { position: absolute; top: .9rem; right: .8rem; }
@@ -281,7 +287,7 @@ nav a:hover, .end a:hover { color: var(--accent); text-decoration: underline; }
 @media screen and (max-width: 18em) {
   .gallery .project-card { display: flex; }
   .gallery .cover { height: 80px; min-height: 0; border: 0; border-bottom: 1px solid var(--line); background-size: auto 100%; background-position: calc(50% - 27px) center; }
-  .gallery .specta-cover { background-size: cover; background-position: center; }
+  .gallery .specta-cover, .gallery .financial-cover { background-size: cover; background-position: center; }
   .intro .reading-primary { max-width: 100%; padding-inline: .65rem; gap: .45rem; }
   .feature .card-body { padding: .7rem; overflow-wrap: anywhere; }
   .feature .card-body p { padding: 0; }

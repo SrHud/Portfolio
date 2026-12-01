@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="titulo descricao" lang="pt-BR">
+  <title id="titulo">Transferência de R$ 200 entre duas contas</title>
+  <desc id="descricao">Exemplo fictício de uma transferência compensada. A conta A passa de R$ 800 para R$ 600. A conta B passa de R$ 200 para R$ 400. O total das duas contas continua em R$ 1.000.</desc>
+  <defs>
+    <pattern id="papel" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".7" fill="#173c47" opacity=".13"/>
+    </pattern>
+    <pattern id="linhas" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="m-2 2 4-4m-3 11 10-10m-2 10 4-4" fill="none" stroke="#934827" stroke-width="1" opacity=".55"/>
+    </pattern>
+    <clipPath id="barra-antes"><rect x="38" y="113" width="247" height="23" rx="4"/></clipPath>
+    <clipPath id="barra-depois"><rect x="355" y="113" width="247" height="23" rx="4"/></clipPath>
+  </defs>
+  <path fill="#f4f0e5" d="M0 0h640v320H0z"/>
+  <path fill="url(#papel)" d="M0 0h640v320H0z"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#153744">
+    <text x="23" y="41" font-size="31" font-family="Georgia, 'Times New Roman', serif" font-weight="bold">Transferência de R$ 200</text>
+    <g aria-hidden="true">
+      <circle cx="527" cy="29" r="9" fill="#799bd8" stroke="#294c66" stroke-width="1.5"/>
+      <path d="M543 29h39m-7-6 7 6-7 6" fill="none" stroke="#153744" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="594" y="21" width="16" height="16" rx="2" fill="#eeaf85" stroke="#794629" stroke-width="1.5"/>
+    </g>
+    <g fill="#fffdf6" stroke="#b4b7ad" stroke-width="1.5">
+      <rect x="20" y="64" width="283" height="181" rx="7"/>
+      <rect x="337" y="64" width="283" height="181" rx="7"/>
+    </g>
+    <g font-size="26" font-weight="bold">
+      <text x="38" y="100">Antes</text>
+      <text x="355" y="100">Depois</text>
+    </g>
+    <g clip-path="url(#barra-antes)">
+      <path d="M38 113h247v23H38z" fill="#799bd8"/>
+      <path d="M235.6 113H285v23h-49.4z" fill="#eeaf85"/>
+      <path d="M235.6 113H285v23h-49.4z" fill="url(#linhas)"/>
+      <path d="M235.6 113v23" stroke="#fffdf6" stroke-width="3"/>
+    </g>
+    <g clip-path="url(#barra-depois)">
+      <path d="M355 113h247v23H355z" fill="#799bd8"/>
+      <path d="M503.2 113H602v23h-98.8z" fill="#eeaf85"/>
+      <path d="M503.2 113H602v23h-98.8z" fill="url(#linhas)"/>
+      <path d="M503.2 113v23" stroke="#fffdf6" stroke-width="3"/>
+    </g>
+    <g fill="#799bd8" stroke="#294c66" stroke-width="1.5">
+      <circle cx="46" cy="166" r="7"/><circle cx="363" cy="166" r="7"/>
+    </g>
+    <g fill="#eeaf85" stroke="#794629" stroke-width="1.5">
+      <rect x="39" y="204" width="14" height="14" rx="2"/><rect x="356" y="204" width="14" height="14" rx="2"/>
+    </g>
+    <g font-size="23">
+      <text x="62" y="174">Conta A</text><text x="379" y="174">Conta A</text>
+      <text x="62" y="219">Conta B</text><text x="379" y="219">Conta B</text>
+    </g>
+    <path d="M38 188h247m70 0h247" stroke="#d3d4c9" stroke-width="1"/>
+    <g text-anchor="end" font-size="29" font-weight="bold">
+      <text x="285" y="175">R$ 800</text><text x="602" y="175">R$ 600</text>
+      <text x="285" y="220">R$ 200</text><text x="602" y="220">R$ 400</text>
+    </g>
+    <path d="M309 154h21m-7-6 7 6-7 6" fill="none" stroke="#153744" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="20" y="258" width="600" height="49" rx="7" fill="#173d49"/>
+    <g fill="#fffdf6">
+      <text x="38" y="291" font-size="23">Total nas duas contas</text>
+      <text x="602" y="293" text-anchor="end" font-weight="bold" font-size="31">R$ 1.000</text>
+    </g>
+  </g>
+</svg>
