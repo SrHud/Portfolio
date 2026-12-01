@@ -89,7 +89,7 @@
           <div class="cover property-cover" aria-hidden="true"></div>
           <div class="card-body"><div>
             <h3 id="card-forflip-website">ForFlip Website</h3>
-            <p id="desc-forflip-website">Busca de imóveis, escolha de acabamentos e acompanhamento da obra.</p>
+            <p id="desc-forflip-website">Do imóvel à reforma, com cronograma, diários de obra e escolha de acabamentos.</p>
             <small class="tech-list">
               <span class="tech-label"><img src="./assets/tech/react.svg" width="20" height="20" alt="">React</span>
               <span class="tech-label"><img src="./assets/tech/vite.svg" width="20" height="20" alt="">Vite</span>
@@ -230,7 +230,7 @@
         </div>
       </article>
       <article class="case" id="forflip-website" tabindex="-1" aria-labelledby="titulo-forflip-website">
-        <header class="case-heading"><p class="eyebrow">ForFlip Website</p><h2 id="titulo-forflip-website">Encontre um imóvel e acompanhe o projeto.</h2>
+        <header class="case-heading"><p class="eyebrow">ForFlip Website</p><h2 id="titulo-forflip-website">Da escolha do imóvel à gestão da obra.</h2>
           <dl class="stack">
             <dt>Linguagem e interface</dt><dd class="tech-list">
               <span class="tech-label"><img src="./assets/tech/typescript.svg" width="20" height="20" alt="">TypeScript</span>
@@ -247,20 +247,26 @@
             </dd>
           </dl>
         </header>
-        <div class="case-body"><p>Quem procura um apartamento no Rio de Janeiro pode filtrar os imóveis por bairro, número de quartos e preço. Cada imóvel tem uma ficha com galeria de fotos para o visitante conhecer os ambientes antes de marcar uma visita.</p>
-          <p>Durante a reforma, o cliente recebe um link para acompanhar as etapas do projeto, consultar as datas e ver o progresso da obra.</p>
-          <p><a href="https://forflip.com.br/">Visitar o site da ForFlip</a></p>
+        <div class="case-body"><p>A ForFlip acompanha o comprador desde a busca pelo imóvel até a reforma. A equipe usa o projeto para planejar os serviços e registrar a execução. Na área do cliente, o comprador vê em que fase está a obra, o que já foi feito e quais acabamentos ainda precisa escolher.</p>
+          <h3>Como a equipe planeja a obra</h3>
+          <p>O planejador divide a reforma em etapas, atribui responsáveis e organiza as datas em um cronograma de Gantt. Pode vincular a instalação do piso ao preparo do contrapiso, por exemplo. Se o preparo terminar mais tarde, as datas da instalação podem ser recalculadas. A equipe pode comparar o cronograma atualizado com o plano original que salvou.</p>
+          <p>Durante a obra, a equipe atualiza as etapas e registra no diário os serviços executados, com data, descrição e fotos quando disponíveis. Em <strong>Exportar Relatório</strong>, escolhe se o PDF deve incluir o cronograma, o detalhamento das etapas e os registros do diário.</p>
+          <h3>Como o cliente consulta o andamento e os relatórios</h3>
+          <p>Na área do comprador, o cliente escolhe seu projeto e abre <strong>Ver Detalhes</strong>. A tela mostra a fase atual, a previsão de término dessa fase e as etapas pendentes, em andamento e concluídas. Se duas de cinco etapas estão concluídas, por exemplo, o indicador do painel mostra 40%.</p>
+          <p>Para consultar o relato de um dia, o cliente abre um registro datado no <strong>Diário de Obras</strong>. Ali encontra a etapa, a descrição do serviço e os comentários da equipe, além de poder ampliar as fotos anexadas. Pelo link de acompanhamento que a equipe compartilha, também pode consultar as datas, o progresso das etapas e os relatos mais recentes.</p>
+          <h3>Como o comprador escolhe os acabamentos predefinidos</h3>
+          <p>O planejador define quantos ambientes de cada categoria a obra terá. Pode usar opções do pacote principal ou cadastrar alternativas específicas para o imóvel. Em <strong>Escolher Acabamentos</strong>, o comprador percorre os ambientes, compara as opções liberadas e vê quais estão incluídas e quais têm custo adicional.</p>
+          <p>A plataforma salva o rascunho automaticamente. O comprador pode retomar a seleção, revisar o total dos adicionais e confirmar o envio. Se uma opção deixou de estar disponível, ela fica sinalizada para revisão. Depois do envio, a equipe consulta as escolhas por ambiente na ficha da obra e pode exportar o relatório de acabamentos.</p>
           <h3>Por que os filtros fazem parte do endereço</h3>
-          <p>O visitante pode copiar uma busca de dois quartos em um bairro e enviar o endereço a outra pessoa. A página lê os critérios da URL e filtra os anúncios no navegador. Isso torna a seleção compartilhável e funciona enquanto o conjunto de imóveis retornado cabe no cliente.</p>
+          <p>Na busca pública, o visitante filtra imóveis no Rio de Janeiro por bairro, número de quartos e preço, e pode abrir a ficha com fotos antes de agendar uma visita. Como a página lê os filtros da URL, duas pessoas que abrem o mesmo link veem os mesmos critérios de busca.</p>
           <figure class="case-figure">
             <img src="./assets/forflip-busca-compartilhada.svg" width="640" height="320" loading="lazy" decoding="async" alt="Computador e celular exibem a mesma fachada, com os filtros Bairro A e dois quartos. Um elo liga as duas telas.">
             <figcaption>Quem recebe o link no celular encontra a mesma busca de dois quartos que foi montada no computador.</figcaption>
           </figure>
           <h3>Como o acompanhamento carrega os dados</h3>
           <p>A tela usa o identificador do link para consultar as etapas da obra via Supabase. O TanStack Query associa o resultado àquele link, mantendo o cache de cada acompanhamento separado. Busca, ficha do imóvel e acompanhamento também são carregados sob demanda com React.lazy e Suspense.</p>
-          <h3>Quando o catálogo muda durante a escolha</h3>
-          <p>O comprador escolhe acabamentos por ambiente e categoria. Se um item salvo no rascunho perde a correspondência com o catálogo, a tela mantém a escolha visível para revisão e bloqueia a finalização. A seleção aparece como confirmada quando o servidor aceita a operação.</p>
           <aside class="case-proof"><strong>O que os testes cobrem</strong><p>Há cenários para recuperar escolhas de um rascunho antigo. Na área pública, testes de ponta a ponta com Playwright verificam a mensagem exibida ao abrir um imóvel privado ou inexistente.</p></aside>
+          <p class="case-demo"><a href="https://forflip.com.br/">Visitar o site da ForFlip</a></p>
           <div class="case-footer"><a href="#projetos">Voltar aos projetos</a><a class="next-case" href="#studio">Próximo estudo <strong>Studio <span aria-hidden="true">→</span></strong></a></div>
         </div>
       </article>
