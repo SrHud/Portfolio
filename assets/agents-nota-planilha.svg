@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="304" viewBox="0 0 640 304" role="img" aria-labelledby="title desc">
+  <title id="title">Da foto da nota à planilha</title>
+  <desc id="desc">Exemplo fictício. Na foto, a nota tem lixa por 18 reais e tinta por 32 reais, somando 50 reais. A planilha contém os mesmos itens e valores.</desc>
+  <defs>
+    <linearGradient id="backdrop" x2=".9" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e9f0ec"/>
+      <stop offset="1" stop-color="#d8e7df"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#a8bfaf"/>
+      <stop offset="1" stop-color="#72938a"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".3" y2="1">
+      <stop stop-color="#fffdf1"/>
+      <stop offset="1" stop-color="#eee6cd"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <path id="receipt" d="M0 0h169v159l-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5-7-5z"/>
+  </defs>
+
+  <rect width="640" height="304" fill="url(#backdrop)"/>
+  <g fill="#53796d" opacity=".2" filter="url(#shadow)">
+    <rect x="36" y="55" width="221" height="220" rx="24" transform="rotate(-4 150 150)"/>
+    <rect x="355" y="66" width="252" height="197" rx="11"/>
+  </g>
+
+  <!-- The photographed document has a physical edge and camera framing. -->
+  <g transform="rotate(-3 147 152)">
+    <rect x="36" y="27" width="220" height="248" rx="23" fill="#45695f" stroke="#2c5048" stroke-width="2"/>
+    <rect x="35" y="24" width="220" height="246" rx="23" fill="#23483f" stroke="#23483f" stroke-width="2"/>
+    <rect x="43" y="32" width="204" height="230" rx="17" fill="url(#desk)"/>
+    <rect x="122" y="36" width="47" height="8" rx="4" fill="#2f5147"/>
+    <g transform="translate(61 62) rotate(-1 84 80)">
+      <use href="#receipt" transform="translate(3 4)" fill="#3a594d" opacity=".27"/>
+      <use href="#receipt" fill="url(#paper)"/>
+      <g font-family="Arial, Helvetica, sans-serif" fill="#28443b">
+        <text x="12" y="30" font-size="26" font-weight="700">Nota</text>
+        <text x="155" y="30" text-anchor="end" font-size="23">R$</text>
+        <path d="M12 42h144m-144 72h144" stroke="#8a9d8a" fill="none" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <g font-size="25">
+          <text x="12" y="70">Lixa</text><text x="155" y="70" text-anchor="end">18</text>
+          <text x="12" y="101">Tinta</text><text x="155" y="101" text-anchor="end">32</text>
+          <g font-weight="700"><text x="12" y="144">Total</text><text x="155" y="144" text-anchor="end">50</text></g>
+        </g>
+      </g>
+    </g>
+    <path d="M51 69V55h14m161 0h14v14M51 219v14h14m161 0h14v-14" fill="none" stroke="#f0f5e9" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>
+    <path d="M129 252h33" fill="none" stroke="#e8eee5" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <g fill="none" stroke="#416c60" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M270 152h59" stroke-width="3" stroke-dasharray="3 7"/>
+    <path d="M315 142l12 10-12 10" stroke-width="3"/>
+  </g>
+
+  <!-- The same rows and total become cells. -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="349" y="54" width="256" height="198" rx="11" fill="#a0b8a8" stroke="#76988a"/>
+    <rect x="347" y="51" width="256" height="198" rx="11" fill="#f8faf1" stroke="#759485" stroke-width="1.5"/>
+    <path d="M358 51h234a11 11 0 0 1 11 11v33H347V62a11 11 0 0 1 11-11z" fill="#315b50"/>
+    <g transform="translate(363 64)" stroke="#e8f0dc" fill="none" stroke-width="1.8">
+      <rect width="20" height="17" rx="1.5"/><path d="M0 5.5h20M8 5.5v11.5"/>
+    </g>
+    <text x="393" y="82" font-size="25" font-weight="700" fill="#f4f7e9">Planilha</text>
+    <text x="582" y="82" text-anchor="end" font-size="22" fill="#e3eddf">R$</text>
+    <path d="M348 188h254v49a11 11 0 0 1-11 11H359a11 11 0 0 1-11-11z" fill="#d9e7d9"/>
+    <g stroke="#b4c6b7" stroke-width="1.5"><path d="M348 141h254m-254 47h254M508 95v153"/></g>
+    <g fill="#29493f" font-size="26">
+      <text x="365" y="127">Lixa</text><text x="582" y="127" text-anchor="end">18</text>
+      <text x="365" y="174">Tinta</text><text x="582" y="174" text-anchor="end">32</text>
+      <g font-weight="700"><text x="365" y="226">Total</text><text x="582" y="226" text-anchor="end">50</text></g>
+    </g>
+  </g>
+</svg>

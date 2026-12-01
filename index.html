@@ -131,6 +131,13 @@
           <p>As vistas capturadas servem de referência para criar imagens com IA. O passeio pelo modelo também pode ser gravado em vídeo para mostrar como os ambientes se conectam.</p>
           <h3>Como reproduzir um enquadramento</h3>
           <p>O navegador abre o modelo GLB e o React Three Fiber exibe a cena Three.js na interface. A captura registra a posição da câmera, o ponto para o qual ela olha e o campo de visão. Em outra sessão, o profissional seleciona o arquivo novamente e pode restaurar a mesma vista.</p>
+          <figure class="case-figure">
+            <img src="./assets/studio-enquadramento.webp"
+              srcset="./assets/studio-enquadramento-640.webp 640w, ./assets/studio-enquadramento.webp 1200w"
+              sizes="(max-width: 43.75em) calc(100vw - 2rem), (max-width: 70em) 54vw, 600px"
+              width="1200" height="600" loading="lazy" decoding="async" alt="Planta de uma sala com a câmera apontada para um sofá verde, ao lado de uma perspectiva do mesmo ambiente.">
+            <figcaption>Neste exemplo ilustrado, o cone na planta marca o campo de visão da câmera. À direita, a sala aparece desse ponto de vista.</figcaption>
+          </figure>
           <h3>Qual versão da imagem fica aprovada?</h3>
           <p>Enquanto o profissional revisa uma imagem, outra geração pode terminar. A aprovação registra o identificador da versão escolhida. Assim, a apresentação usa a imagem que ele viu, mesmo que uma mais recente já esteja pronta. Repetir a confirmação preserva a mesma escolha.</p>
           <aside class="case-proof" aria-label="Verificação da câmera"><strong>6 testes de câmera aprovados</strong><p>Um dos cenários restaura a vista, avança os controles por 20 quadros e reaplica o enquadramento cinco vezes. A posição e a orientação permanecem dentro da tolerância do teste.</p><small>Suíte de restauração de câmera · execução local em <time datetime="2026-12-01">1 de dezembro de 2026</time></small></aside>
@@ -180,7 +187,11 @@
           <h3>Como preservar o preço de uma proposta</h3>
           <p>O preço de catálogo pode mudar depois que o cliente recebe o orçamento. Na emissão, a aplicação salva os itens, as condições comerciais e os totais daquela versão. O comparador usa os valores históricos em centavos. Assim, é possível explicar uma diferença entre propostas mesmo depois de um reajuste no catálogo.</p>
           <h3>Como reconhecer o mesmo item entre versões</h3>
-          <p>Se uma cadeira passar da sala para o escritório, a identidade do item permite reconhecer a mudança de ambiente. O comparador associa as duas entradas à mesma cadeira e indica o que mudou. A suíte de testes do Node.js também cobre a leitura de propostas em formatos antigos.</p>
+          <p>O comparador usa o identificador do item para encontrá-lo nas duas versões, mesmo quando o ambiente muda. A suíte de testes do Node.js também cobre a leitura de propostas em formatos antigos.</p>
+          <figure class="case-figure">
+            <img src="./assets/specta-cadeira-ambientes.svg" width="640" height="300" loading="lazy" decoding="async" alt="A cadeira de encosto terracota aparece primeiro junto ao sofá da sala e depois junto à mesa do escritório.">
+            <figcaption>A cadeira CAD-01 mudou da sala para o escritório. Ao comparar os orçamentos, o arquiteto vê uma única alteração de ambiente.</figcaption>
+          </figure>
           <aside class="case-proof" aria-label="Verificação dos orçamentos"><strong>11 testes de comparação aprovados</strong><p>Na transferência de uma cadeira entre ambientes, o comparador registrou uma alteração, zero inclusões e zero remoções. Outro teste confirmou que inverter as versões também inverte o sinal da diferença de valor.</p><small>Suíte do comparador de orçamentos · execução local em <time datetime="2026-12-01">1 de dezembro de 2026</time></small></aside>
           <p class="case-demo"><a href="./demonstracoes.html#orcamento">Experimentar a comparação de orçamentos</a></p>
           <div class="case-footer"><a href="#projetos">Voltar aos projetos</a><a class="next-case" href="#agents">Próximo estudo <strong>ForFlip Agents <span aria-hidden="true">→</span></strong></a></div>
@@ -204,6 +215,10 @@
         <div class="case-body"><p>Transcrever notas fiscais exige copiar os mesmos campos a cada compra. Um dos agentes da ForFlip recebe a foto ou o PDF pelo WhatsApp, extrai os dados e registra o resumo e os itens no Google Sheets.</p>
           <h3>Da leitura do arquivo aos campos da planilha</h3>
           <p>O agente tenta aproveitar o texto já presente no PDF. Quando precisa ler uma imagem, usa reconhecimento óptico de caracteres (OCR) do Cloud Vision. O Gemini organiza o texto em campos, e uma etapa de validação normaliza valores e itens. A integração com o Google Sheets grava uma linha de resumo e o detalhamento dos produtos.</p>
+          <figure class="case-figure">
+            <img src="./assets/agents-nota-planilha.svg" width="640" height="304" loading="lazy" decoding="async" alt="Uma foto de nota fiscal e uma planilha mostram os mesmos dois itens, lixa de R$ 18 e tinta de R$ 32.">
+            <figcaption>Nesta nota fictícia, lixa e tinta viram duas linhas na planilha. O resumo da compra conserva o total de R$ 50.</figcaption>
+          </figure>
           <h3>Como distinguir um evento repetido de outra foto da nota</h3>
           <p>Um webhook pode entregar a mesma mensagem duas vezes. O núcleo compartilhado pelos agentes mantém em memória os identificadores de eventos recentes. Já o agente fiscal consulta no SQLite a assinatura do arquivo (hash) e a combinação de número da nota e CNPJ do emitente. Essa última comparação ajuda a reconhecer a mesma nota até quando a segunda foto é diferente da primeira.</p>
           <p class="case-demo"><a href="./demonstracoes.html#reenvios">Simular o reenvio de uma nota fiscal</a></p>
@@ -233,6 +248,10 @@
           <p><a href="https://forflip.com.br/">Visitar o site da ForFlip</a></p>
           <h3>Por que os filtros fazem parte do endereço</h3>
           <p>O visitante pode copiar uma busca de dois quartos em um bairro e enviar o endereço a outra pessoa. A página lê os critérios da URL e filtra os anúncios no navegador. Isso torna a seleção compartilhável e funciona enquanto o conjunto de imóveis retornado cabe no cliente.</p>
+          <figure class="case-figure">
+            <img src="./assets/forflip-busca-compartilhada.svg" width="640" height="320" loading="lazy" decoding="async" alt="Computador e celular exibem a mesma fachada, com os filtros Bairro A e dois quartos. Um elo liga as duas telas.">
+            <figcaption>Quem recebe o link no celular encontra a mesma busca de dois quartos que foi montada no computador.</figcaption>
+          </figure>
           <h3>Como o acompanhamento carrega os dados</h3>
           <p>A tela usa o identificador do link para consultar as etapas da obra via Supabase. O TanStack Query associa o resultado àquele link, mantendo o cache de cada acompanhamento separado. Busca, ficha do imóvel e acompanhamento também são carregados sob demanda com React.lazy e Suspense.</p>
           <h3>Quando o catálogo muda durante a escolha</h3>

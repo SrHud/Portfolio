@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Uma busca de imóveis compartilhada por link</title>
+  <desc id="descricao">O computador e o celular mostram a mesma fachada ilustrada e a mesma seleção: Bairro A e dois quartos. Um elo entre as telas representa o endereço compartilhado.</desc>
+  <defs>
+    <linearGradient id="fundo" x2="1" y2=".8">
+      <stop stop-color="#f6eee2"/>
+      <stop offset="1" stop-color="#eadbc7"/>
+    </linearGradient>
+    <linearGradient id="ceu" x2=".85" y2="1">
+      <stop stop-color="#d1dfd1"/>
+      <stop offset="1" stop-color="#f2d8af"/>
+    </linearGradient>
+    <pattern id="janelas" width="17" height="17" patternUnits="userSpaceOnUse">
+      <rect width="17" height="17" fill="#9d8068"/>
+      <rect x="1" y="1" width="14" height="15" fill="#677f76"/>
+      <path d="m2 9 9-8h3L2 15z" fill="#aeb6a0" opacity=".49"/>
+      <path d="M8 0v16" stroke="#c2ab8d" stroke-width="1.4"/>
+    </pattern>
+    <g id="piso">
+      <path d="M85 0h77v17H85z" fill="#c79a78"/>
+      <path d="M162 0l27-9v17l-27 9z" fill="#a97156"/>
+      <path d="M88 0h68v15H88z" fill="url(#janelas)"/>
+      <path d="m169 1 5-2v9l-5 2zm10-4 5-2v9l-5 2z" fill="#5f7469"/>
+      <path d="M81 12h81l29-10v3l-29 11H81z" fill="#e4cdab"/>
+      <path d="M81 15h81v3H81z" fill="#ccaf91"/>
+      <path d="m162 15 29-10v3l-29 10z" fill="#a97f62"/>
+      <g stroke="#856d54" stroke-width=".9" fill="none">
+        <path d="M82 10h79l28-10M82 7h79l28-10M86 7v5m11-5v5m12-5v5m12-5v5m13-5v5m13-5v5m13-5v5m10-8v5m10-9v5"/>
+      </g>
+    </g>
+    <g id="arvore">
+      <path d="M0 0v-20m0 10-7-7m7 4 6-8" fill="none" stroke="#786e52" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M-11-19q-4-6 1-10-1-6 5-7 3-6 9-3 7-3 10 4 6 2 5 8 2 7-4 9-6 4-11 0-10 5-15-1z" fill="#829375"/>
+      <path d="M-9-28q2-7 8-7 2-5 7-3" fill="none" stroke="#a6b496" stroke-width="2.7" stroke-linecap="round"/>
+    </g>
+    <symbol id="fachada" viewBox="0 0 252 132" preserveAspectRatio="xMidYMid slice">
+      <rect width="252" height="132" fill="url(#ceu)"/>
+      <circle cx="190" cy="24" r="12" fill="#f6e5c4"/>
+      <path d="M0 69q25-17 49-10t44-9q16-8 32-3 30 10 49-5 15-11 40-4 22 9 38 1v76H0z" fill="#b8c1a8"/>
+      <path d="M0 83 30 77v-9h12v15h9V62h16v28h22l11 18h66l9-17h11V73h17v6h10V59h14v24h25v28H0z" fill="#a4b09a"/>
+      <path d="M0 98q43-6 87 1t88 0q36-6 77-2v35H0z" fill="#c4ba9c"/>
+      <path d="m0 111 105-12 147 5v19l-126-10L0 124z" fill="#dfcdb1"/>
+      <path d="m47 108 26-7 119-12 32 12-40 11H63z" fill="#a09478" opacity=".47"/>
+      <g transform="translate(-11 0)">
+        <path d="M81 99h82l28-9 1 6-29 12H81z" fill="#b38d6a"/>
+        <use href="#piso" y="80"/><use href="#piso" y="62"/><use href="#piso" y="44"/>
+        <path d="m80 42 27-9h85l-30 11z" fill="#f0debe"/>
+        <path d="M80 42h82v4H80z" fill="#d6bc9c"/><path d="m162 42 30-10v4l-30 10z" fill="#ad886a"/>
+        <path d="M107 36h34v-9h-34z" fill="#ddc3a1"/><path d="m141 36 12-4v-9l-12 4z" fill="#b18b6d"/>
+        <path d="m107 27 12-4h34l-12 4z" fill="#f1ddba"/>
+      </g>
+      <use href="#arvore" transform="translate(57 111) scale(.77)"/>
+      <use href="#arvore" transform="translate(183 105) scale(.52)"/>
+      <path d="M0 128q22-11 41-8 21-9 39 0 42 5 76-3 45-13 96-5v20H0z" fill="#a8ac8e"/>
+    </symbol>
+    <g id="local" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1-9a7 7 0 0 1 7 7c0 5-7 11-7 11S-6 3-6-2a7 7 0 0 1 7-7z"/><circle cx="1" cy="-2" r="2.2"/>
+    </g>
+    <g id="cama" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-10-6v14m0-5h21v5m-20-6v-3h17q3 0 3 3v2"/><rect x="-7" y="-6" width="6" height="5" rx="1.3"/>
+    </g>
+    <g id="elo" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round">
+      <path d="m-4-3 5-5a6 6 0 1 1 8 8L4 5m0-2-5 5a6 6 0 1 1-8-8l5-5M-5 5 5-5"/>
+    </g>
+    <clipPath id="foto-grande"><rect x="39" y="74" width="271" height="128" rx="4"/></clipPath>
+    <clipPath id="foto-pequena"><rect x="454" y="69" width="142" height="91" rx="5"/></clipPath>
+  </defs>
+  <rect width="640" height="320" fill="url(#fundo)"/>
+  <g fill="none" stroke="#d3c2aa" stroke-width="1" opacity=".50">
+    <path d="M-9 31h76L108-6M-9 20h71L93-8m181 0 50 41 28 10 35 33 53-10 40-22 89-10 77 19m-333-60 52 44 28 10 31 29 37-7 40-22 87-10 67 16"/>
+    <path d="m-8 278 74-25 80 16 72 38 66-9 47-39 64-20 94 22 57 44 112-7m-652-10 66-22 72 15 73 38 75-9 46-38 61-19 88 21 57 46 117-7"/>
+  </g>
+  <ellipse cx="178" cy="275" rx="164" ry="7" fill="#b59e83" opacity=".33"/>
+  <ellipse cx="524" cy="295" rx="87" ry="6" fill="#b59e83" opacity=".33"/>
+  <rect x="24" y="37" width="301" height="226" rx="12" fill="#5b6256"/>
+  <rect x="28" y="40" width="293" height="220" rx="9" fill="#3e493f"/>
+  <rect x="34" y="48" width="281" height="202" rx="5" fill="#f9f5ed"/>
+  <circle cx="45" cy="59" r="2.4" fill="#b99174"/><circle cx="54" cy="59" r="2.4" fill="#cbb68e"/><circle cx="63" cy="59" r="2.4" fill="#97a18a"/>
+  <rect x="84" y="54" width="176" height="10" rx="5" fill="#e4e0d3"/>
+  <path d="M35 69h279" stroke="#dcccc0"/>
+  <g clip-path="url(#foto-grande)"><use href="#fachada" x="39" y="74" width="271" height="128"/></g>
+  <rect x="42" y="212" width="117" height="30" rx="9" fill="#e1e5d4"/>
+  <rect x="166" y="212" width="140" height="30" rx="9" fill="#f2e2cf"/>
+  <use href="#local" transform="translate(56 226)" color="#455e4f"/><use href="#cama" transform="translate(185 226)" color="#785842"/>
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="600">
+    <text x="69" y="234" fill="#354e40">Bairro A</text><text x="203" y="234" fill="#634632">2 quartos</text>
+  </g>
+  <path d="M24 260h301l17 10H8z" fill="#adab98"/><path d="M8 270h334l-6 5H15z" fill="#767d6b"/>
+  <path d="M136 261h76l3 4h-83z" fill="#858e7c"/>
+  <path d="M328 151h110" fill="none" stroke="#9f7c5d" stroke-width="2.5" stroke-dasharray="4 5"/>
+  <path d="m433 146 7 5-7 5" fill="none" stroke="#86674e" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="382" cy="151" r="25" fill="#f5edde" stroke="#d2bea2" stroke-width="1.3"/>
+  <use href="#elo" transform="translate(382 151) scale(1.25)" color="#59705d"/>
+  <rect x="439" y="24" width="172" height="268" rx="23" fill="#716e5e"/>
+  <rect x="442" y="25" width="166" height="264" rx="21" fill="#3c493f"/>
+  <rect x="448" y="32" width="154" height="249" rx="17" fill="#f9f5ed"/>
+  <rect x="503" y="37" width="42" height="5" rx="2.5" fill="#566355"/>
+  <rect x="465" y="51" width="120" height="10" rx="5" fill="#e4e0d3"/>
+  <g clip-path="url(#foto-pequena)"><use href="#fachada" x="454" y="69" width="142" height="91"/></g>
+  <rect x="454" y="170" width="142" height="33" rx="9" fill="#e1e5d4"/>
+  <rect x="454" y="210" width="142" height="33" rx="9" fill="#f2e2cf"/>
+  <use href="#local" transform="translate(472 186)" color="#455e4f"/><use href="#cama" transform="translate(472 226)" color="#785842"/>
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="600">
+    <text x="490" y="194" fill="#354e40">Bairro A</text><text x="490" y="234" fill="#634632">2 quartos</text>
+  </g>
+  <rect x="503" y="268" width="42" height="3.5" rx="2" fill="#8f9886"/>
+</svg>
