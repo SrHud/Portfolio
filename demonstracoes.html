@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f9faf7">
-  <meta name="description" content="Experimente o histórico de preços de um orçamento e o reconhecimento de notas reenviadas em duas demonstrações do portfólio de Hudson Abrantes.">
+  <meta name="description" content="Simule a carteira de cripto e o orçamento mensal do Financial App, compare propostas do Specta e experimente o reenvio de notas fiscais do ForFlip Agents.">
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="canonical" href="https://srhud.github.io/Portfolio/demonstracoes.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://srhud.github.io/Portfolio/demonstracoes.html">
   <meta property="og:title" content="Hudson Abrantes · Demonstrações">
-  <meta property="og:description" content="Experimente o histórico de preços de um orçamento e o reconhecimento de notas fiscais reenviadas.">
+  <meta property="og:description" content="Explore quatro demonstrações interativas de finanças pessoais, orçamentos e automação de notas fiscais.">
   <meta property="og:image" content="https://srhud.github.io/Portfolio/assets/portfolio-social.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -19,8 +19,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>Demonstrações de engenharia · Hudson Abrantes</title>
   <link rel="stylesheet" href="./portfolio.css">
-  <link rel="stylesheet" href="./demonstracoes.css">
-  <script defer src="./demonstracoes.js"></script>
+  <link rel="stylesheet" href="./demonstracoes.css?v=financeiro">
+  <script defer src="./demonstracoes.js?v=financeiro"></script>
 </head>
 <body>
   <a class="skip" href="#principal">Ir ao conteúdo</a>
@@ -36,11 +36,120 @@
   <main class="frame" id="principal">
     <section class="lab-intro" aria-labelledby="titulo">
       <h1 id="titulo">Demons&shy;tra&shy;ções</h1>
-      <div class="lab-guide"><p>Compare versões de um orçamento ou acompanhe uma nota fiscal reenviada. As duas simulações usam dados fictícios e rodam no seu navegador.</p>
-        <div class="lab-links"><a href="#orcamento">Orçamentos</a><a href="#reenvios">Reenvios de notas</a></div>
-      </div>
+      <div class="lab-guide"><p>Escolha um cenário e experimente. As simulações usam dados fictícios e rodam no seu navegador.</p></div>
+      <nav class="lab-links" aria-label="Escolher demonstração">
+        <a href="#carteira-cripto">
+          <img src="./assets/financial-investimentos-640.webp" width="640" height="320" alt="">
+          <span class="lab-link-label"><small>Financial App</small><strong>Carteira de cripto</strong></span>
+        </a>
+        <a href="#orcamento-mensal">
+          <img src="./assets/financial-categorias-640.webp" width="640" height="320" alt="">
+          <span class="lab-link-label"><small>Financial App</small><strong>Orçamento mensal</strong></span>
+        </a>
+        <a href="#orcamento">
+          <img src="./assets/specta-materiais-render-640.webp" width="640" height="320" alt="">
+          <span class="lab-link-label"><small>Specta</small><strong>Comparar propostas</strong></span>
+        </a>
+        <a href="#reenvios">
+          <img src="./assets/agents-nota-planilha.svg" width="640" height="304" alt="">
+          <span class="lab-link-label"><small>ForFlip Agents</small><strong>Reenvio de notas</strong></span>
+        </a>
+      </nav>
     </section>
     <noscript><p class="js-note">Ative o JavaScript para alterar as simulações. Os exemplos iniciais e os links dos projetos continuam disponíveis.</p></noscript>
+    <section class="finance-lab" id="carteira-cripto" aria-labelledby="titulo-carteira-cripto">
+      <header class="fin-copy">
+        <p class="fin-eyebrow">Financial App · Investimentos</p>
+        <h2 id="titulo-carteira-cripto">Quanto vale meio ether?</h2>
+        <p>Uma compra de 0,5 ETH a US$ 1.600 por unidade custou US$ 800. Mude a cotação fictícia do ether e o câmbio para ver quanto esse lote vale em cada moeda.</p>
+        <a class="return-link" href="./#financial-app">Conhecer o Financial App</a>
+      </header>
+      <div class="fin-surface eth-panel">
+        <fieldset id="eth-controles" class="eth-fields" disabled>
+          <legend class="eth-sr">Simular a posição de 0,5 ETH</legend>
+          <div class="eth-head">
+            <div class="fin-result eth-result">
+              <span>Valor da posição</span>
+              <strong id="eth-valor">R$ 5.000,00</strong>
+            </div>
+            <fieldset class="eth-unit">
+              <legend class="eth-sr">Moeda de exibição</legend>
+              <label><input type="radio" name="eth-moeda" id="eth-brl" value="BRL" checked><span>Real</span></label>
+              <label><input type="radio" name="eth-moeda" id="eth-usd" value="USD"><span>Dólar</span></label>
+            </fieldset>
+          </div>
+          <p class="eth-delta" data-direcao="ganho" id="eth-resultado">Ganho de R$ 1.000,00 (+25%)</p>
+          <dl class="eth-chart" aria-label="Comparação entre o custo da compra e o valor atual do lote">
+            <div><dt>Custo de compra</dt><dd id="eth-custo">R$ 4.000,00</dd><dd class="eth-track" aria-hidden="true"><span id="eth-barra-custo" style="width:80%"></span></dd></div>
+            <div><dt>Valor da posição</dt><dd id="eth-valor-barra">R$ 5.000,00</dd><dd class="eth-track" aria-hidden="true"><span id="eth-barra-valor" style="width:100%"></span></dd></div>
+          </dl>
+          <div class="fin-control-grid eth-inputs">
+            <label class="fin-control eth-control" for="eth-preco">
+              <span>Preço de 1 ETH</span><strong id="eth-preco-lido" aria-hidden="true">US$ 2.000,00</strong>
+              <input type="range" id="eth-preco" min="800" max="3200" step="100" value="2000" aria-label="Preço de 1 ETH em dólares" aria-valuetext="2.000 dólares por ether">
+              <span class="eth-ends" aria-hidden="true"><span>US$ 800</span><span>US$ 3.200</span></span>
+            </label>
+            <label class="fin-control eth-control" for="eth-cambio">
+              <span>Câmbio de US$ 1</span><strong id="eth-cambio-lido" aria-hidden="true">R$ 5,00</strong>
+              <input type="range" id="eth-cambio" min="4" max="6.5" step="0.25" value="5" aria-label="Câmbio de um dólar em reais" aria-valuetext="5 reais por dólar">
+              <span class="eth-ends" aria-hidden="true"><span>R$ 4,00</span><span>R$ 6,50</span></span>
+            </label>
+          </div>
+          <div class="fin-actions">
+            <button id="eth-equilibrio" type="button">Testar ponto de equilíbrio</button>
+            <button id="eth-restaurar" type="button">Restaurar exemplo</button>
+          </div>
+        </fieldset>
+        <span class="eth-sr" id="eth-anuncio" role="status" aria-atomic="true"></span>
+      </div>
+    </section>
+
+    <section class="finance-lab" id="orcamento-mensal" aria-labelledby="titulo-orcamento-mensal">
+      <header class="fin-copy">
+        <p class="fin-eyebrow">Financial App · Orçamento</p>
+        <h2 id="titulo-orcamento-mensal">Quanto ainda cabe no mês?</h2>
+        <p>Experimente o orçamento de alimentação. Mude o limite ou marque quais compras entram na conta para ver o saldo da categoria.</p>
+        <a class="return-link" href="./#financial-app">Conhecer o Financial App</a>
+      </header>
+      <div class="fin-surface">
+        <div class="fin-result mensal-resumo" id="mensal-resumo">
+          <p class="mensal-periodo">Alimentação · Junho</p>
+          <div class="mensal-saldo" role="status" aria-live="polite" aria-atomic="true">
+            <span id="mensal-rotulo">Saldo disponível</span>
+            <strong id="mensal-saldo">R$ 300,00</strong>
+          </div>
+          <div class="mensal-barra" aria-hidden="true"><span id="mensal-preenchimento" style="width:40%"></span></div>
+          <div class="mensal-detalhe"><span id="mensal-total">R$ 200,00 em compras</span><strong id="mensal-percentual">40% do limite</strong></div>
+        </div>
+        <fieldset class="mensal-controles" id="mensal-controles" disabled>
+          <legend class="mensal-legend">Ajustar o orçamento de alimentação</legend>
+          <label class="fin-control mensal-limite" for="mensal-limite">Limite do mês
+            <select id="mensal-limite" name="mensal-limite">
+              <option value="15000">R$ 150,00</option><option value="20000">R$ 200,00</option><option value="35000">R$ 350,00</option><option value="50000" selected>R$ 500,00</option>
+            </select>
+          </label>
+          <fieldset class="mensal-lista">
+            <legend>Compras do mês</legend>
+            <label class="mensal-compra">
+              <input type="checkbox" name="compra-mensal" value="8000" checked>
+              <span class="mensal-item"><strong>Feira da semana</strong><small>Contabilizada</small></span><span class="mensal-valor">R$ 80,00</span>
+            </label>
+            <label class="mensal-compra">
+              <input type="checkbox" name="compra-mensal" value="12000" checked>
+              <span class="mensal-item"><strong>Supermercado</strong><small>Contabilizada</small></span><span class="mensal-valor">R$ 120,00</span>
+            </label>
+            <label class="mensal-compra">
+              <input type="checkbox" name="compra-mensal" value="6500">
+              <span class="mensal-item"><strong>Jantar fora</strong><small>Anulada</small></span><span class="mensal-valor">R$ 65,00</span>
+            </label>
+          </fieldset>
+          <div class="fin-actions">
+            <button id="mensal-excesso" type="button">Simular excesso de R$ 65</button>
+            <button id="mensal-restaurar" type="button">Restaurar exemplo</button>
+          </div>
+        </fieldset>
+      </div>
+    </section>
     <section class="lab" id="orcamento" aria-labelledby="titulo-orcamento">
       <header class="lab-header">
         <p class="eyebrow">Specta</p>

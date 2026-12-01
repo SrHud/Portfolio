@@ -127,5 +127,126 @@ function iniciarReenvios() {
   restaurar();
 }
 
+function iniciarCarteiraCrypto() {
+  const painel = document.getElementById("carteira-cripto");
+  const controles = painel.querySelector("#eth-controles");
+  const preco = painel.querySelector("#eth-preco");
+  const cambio = painel.querySelector("#eth-cambio");
+  const reais = painel.querySelector("#eth-brl");
+  const valor = painel.querySelector("#eth-valor");
+  const resultado = painel.querySelector("#eth-resultado");
+  const custo = painel.querySelector("#eth-custo");
+  const valorBarra = painel.querySelector("#eth-valor-barra");
+  const barraCusto = painel.querySelector("#eth-barra-custo");
+  const barraValor = painel.querySelector("#eth-barra-valor");
+  const precoLido = painel.querySelector("#eth-preco-lido");
+  const cambioLido = painel.querySelector("#eth-cambio-lido");
+  const anuncio = painel.querySelector("#eth-anuncio");
+  const dolar = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "USD" });
+  const percentual = new Intl.NumberFormat("pt-BR", { style: "percent", maximumFractionDigits: 2 });
+  const emDolares = centavos => dolar.format(centavos / 100);
+  const quantidadeETH = 0.5;
+  const custoEmDolar = 160000 * quantidadeETH;
+
+  function atualizar() {
+    const precoEmCentavos = Number(preco.value) * 100;
+    const centavosPorDolar = Math.round(Number(cambio.value) * 100);
+    const posicaoEmDolar = precoEmCentavos * quantidadeETH;
+    const paraMoedaEscolhida = centavos => reais.checked
+      ? emReais(Math.round(centavos * centavosPorDolar / 100))
+      : emDolares(centavos);
+    const diferenca = posicaoEmDolar - custoEmDolar;
+    const maximo = Math.max(custoEmDolar, posicaoEmDolar);
+    const taxa = percentual.format(diferenca / custoEmDolar);
+
+    precoLido.textContent = emDolares(precoEmCentavos);
+    cambioLido.textContent = emReais(centavosPorDolar);
+    preco.setAttribute("aria-valuetext", precoLido.textContent + " por ether");
+    cambio.setAttribute("aria-valuetext", cambioLido.textContent + " por dólar");
+    valor.textContent = paraMoedaEscolhida(posicaoEmDolar).replace(/\u00a0/g, " ");
+    valorBarra.textContent = valor.textContent;
+    custo.textContent = paraMoedaEscolhida(custoEmDolar);
+    barraCusto.style.width = (custoEmDolar / maximo * 100) + "%";
+    barraValor.style.width = (posicaoEmDolar / maximo * 100) + "%";
+
+    if (diferenca === 0) {
+      resultado.dataset.direcao = "equilibrio";
+      resultado.textContent = "Em equilíbrio · 0%";
+    } else {
+      const ganho = diferenca > 0;
+      resultado.dataset.direcao = ganho ? "ganho" : "perda";
+      const saldo = paraMoedaEscolhida(Math.abs(diferenca));
+      resultado.textContent = (ganho ? "Ganho de " : "Perda de ") + saldo +
+        " (" + (ganho ? "+" : "") + taxa + ")";
+    }
+  }
+
+  function atualizarEAnunciar() {
+    atualizar();
+    anuncio.textContent = "Posição de " + valor.textContent + ". " + resultado.textContent + ".";
+  }
+
+  controles.addEventListener("input", atualizar);
+  controles.addEventListener("change", atualizarEAnunciar);
+  document.getElementById("eth-equilibrio").addEventListener("click", () => {
+    preco.value = String(custoEmDolar / quantidadeETH / 100);
+    atualizarEAnunciar();
+  });
+  document.getElementById("eth-restaurar").addEventListener("click", () => {
+    preco.value = preco.defaultValue;
+    cambio.value = cambio.defaultValue;
+    reais.checked = true;
+    atualizarEAnunciar();
+  });
+  controles.disabled = false;
+  atualizar();
+}
+
+function iniciarOrcamentoMensal() {
+  const controles = document.getElementById("mensal-controles");
+  const compras = Array.from(controles.querySelectorAll('input[name="compra-mensal"]'));
+  const limite = document.getElementById("mensal-limite");
+  const resumo = document.getElementById("mensal-resumo");
+  const saldo = document.getElementById("mensal-saldo");
+  const rotulo = document.getElementById("mensal-rotulo");
+  const total = document.getElementById("mensal-total");
+  const percentual = document.getElementById("mensal-percentual");
+  const preenchimento = document.getElementById("mensal-preenchimento");
+  const formatarPercentual = new Intl.NumberFormat("pt-BR", { style: "percent", maximumFractionDigits: 1 });
+
+  function atualizar() {
+    let gasto = 0;
+    for (const compra of compras) {
+      if (compra.checked) gasto += Number(compra.value);
+      compra.closest("label").querySelector("small").textContent = compra.checked ? "Contabilizada" : "Anulada";
+    }
+    const teto = Number(limite.value);
+    const restante = teto - gasto;
+    const uso = gasto / teto;
+    resumo.classList.toggle("mensal-excedido", restante < 0);
+    rotulo.textContent = restante < 0 ? "Acima do limite" : restante === 0 ? "Limite atingido" : "Saldo disponível";
+    saldo.textContent = emReais(Math.abs(restante)).replace(/\u00a0/g, " ");
+    total.textContent = emReais(gasto) + " em compras";
+    percentual.textContent = formatarPercentual.format(uso) + " do limite";
+    preenchimento.style.width = Math.min(uso * 100, 100) + "%";
+  }
+
+  atualizar();
+  controles.disabled = false;
+  controles.addEventListener("change", atualizar);
+  document.getElementById("mensal-excesso").addEventListener("click", () => {
+    limite.value = "20000";
+    for (const compra of compras) compra.checked = true;
+    atualizar();
+  });
+  document.getElementById("mensal-restaurar").addEventListener("click", () => {
+    limite.value = limite.querySelector("option[selected]").value;
+    for (const compra of compras) compra.checked = compra.defaultChecked;
+    atualizar();
+  });
+}
+
 iniciarOrcamento();
 iniciarReenvios();
+iniciarCarteiraCrypto();
+iniciarOrcamentoMensal();
