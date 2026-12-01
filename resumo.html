@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Resumo técnico de Hudson Abrantes. Quatro projetos de software com decisões de arquitetura, exemplos interativos e comportamentos cobertos por testes.">
+  <title>Hudson Abrantes · Resumo técnico</title>
+  <link rel="stylesheet" href="./resumo.css">
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="./index.html" aria-label="Portfólio de Hudson Abrantes"><b aria-hidden="true">h.</b> Portfólio</a>
+    <nav aria-label="Opções do resumo">
+      <a href="./hudson-abrantes-resumo-tecnico.pdf" download>Baixar PDF</a>
+      <button type="button" hidden id="print-button">Imprimir</button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="nome">
+      <p class="eyebrow">Resumo técnico</p>
+      <h1 id="nome">Hudson Abrantes</h1>
+      <p>Desenvolvimento de aplicações web e automações em TypeScript e JavaScript. Nos projetos de arquitetura e imóveis, o trabalho envolve cenas 3D no navegador, histórico de dados comerciais e integração de serviços de IA.</p>
+    </section>
+    <section aria-labelledby="trabalhos">
+      <h2 id="trabalhos">Decisões de engenharia por projeto</h2>
+      <article>
+        <header><span class="area">Gráficos 3D</span><h3><a href="./index.html#studio">Studio</a></h3></header>
+        <div><p>O Studio, área de criação do Specta, registra a posição, o alvo e o campo de visão da câmera no Three.js. Isso permite reabrir uma vista para comparar imagens do mesmo ambiente.</p>
+          <p class="evidence"><strong>Teste de câmera.</strong> Na execução local de 1º de dezembro de 2026, os seis testes de restauração passaram. Um deles verifica se a orientação se mantém após 20 atualizações dos controles de órbita.</p></div>
+      </article>
+      <article>
+        <header><span class="area">Modelagem de dados</span><h3><a href="./index.html#specta">Specta</a></h3></header>
+        <div><p>Na emissão de um orçamento, a aplicação salva os itens e preços daquela versão. Assim, é possível consultar o valor que o cliente recebeu mesmo depois de um reajuste no catálogo.</p>
+          <p class="evidence"><strong>Teste de comparação.</strong> Os 11 testes passaram na execução local de 1º de dezembro de 2026. Mover uma cadeira de ambiente aparece como uma mudança do mesmo item. <a href="./demonstracoes.html#orcamento">Experimentar a comparação</a>.</p></div>
+      </article>
+      <article>
+        <header><span class="area">Automação de documentos</span><h3><a href="./index.html#agents">ForFlip Agents</a></h3></header>
+        <div><p>O agente fiscal em Node.js recebe notas pelo WhatsApp e registra os itens em planilha. Compara o identificador do evento, o hash do arquivo e a combinação de número da nota e CNPJ do emitente.</p>
+          <p class="evidence"><strong>Limite do hash.</strong> Outra foto da mesma nota pode ter um hash diferente. A identidade fiscal armazenada no SQLite oferece uma segunda comparação. <a href="./demonstracoes.html#reenvios">Simular reenvios</a>.</p></div>
+      </article>
+      <article>
+        <header><span class="area">Interfaces e navegação</span><h3><a href="./index.html#forflip-website">ForFlip Website</a></h3></header>
+        <div><p>A busca de imóveis em React mantém os filtros na URL para que duas pessoas possam abrir a mesma seleção. O acompanhamento das obras usa uma chave de cache por link com TanStack Query.</p>
+          <p class="evidence"><strong>Teste de navegação.</strong> Cenários Playwright verificam se imóveis privados e inexistentes exibem a mesma mensagem de indisponibilidade. <a href="https://forflip.com.br/">Visitar a ForFlip</a>.</p></div>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="https://github.com/SrHud">GitHub · @SrHud</a>
+    <a href="https://srhud.github.io/Portfolio/">srhud.github.io/Portfolio/</a>
+  </footer>
+  <script>
+    const printButton = document.getElementById("print-button");
+    printButton.hidden = false;
+    printButton.addEventListener("click", () => window.print());
+  </script>
+</body>
+</html>

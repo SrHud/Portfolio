@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9faf7">
+  <meta name="description" content="Experimente o histórico de preços de um orçamento e o reconhecimento de notas reenviadas em duas demonstrações do portfólio de Hudson Abrantes.">
+  <title>Demonstrações de engenharia · Hudson Abrantes</title>
+  <link rel="stylesheet" href="./portfolio.css">
+  <link rel="stylesheet" href="./demonstracoes.css">
+  <script defer src="./demonstracoes.js"></script>
+</head>
+<body>
+  <a class="skip" href="#principal">Ir ao conteúdo</a>
+  <header class="masthead frame">
+    <a class="signature" href="./" aria-label="Hudson Abrantes, portfólio">
+      <span class="monogram" aria-hidden="true">h.</span>
+      <span>Hudson Abrantes<small>@SrHud</small></span>
+    </a>
+    <a class="return-link" href="./#projetos">Portfólio</a>
+  </header>
+  <main class="frame" id="principal">
+    <section class="lab-intro" aria-labelledby="titulo">
+      <h1 id="titulo">Demonstrações de engenharia</h1>
+      <p>Altere um orçamento ou reenvie uma nota para ver como cada regra afeta o resultado. Estas simulações foram criadas para o portfólio, usam dados fictícios e rodam no navegador.</p>
+      <div class="lab-links"><a href="#orcamento">Comparar orçamentos</a><a href="#reenvios">Testar reenvios</a></div>
+    </section>
+    <noscript><p class="js-note">Ative o JavaScript para alterar as simulações. Os exemplos iniciais e os links dos projetos continuam disponíveis.</p></noscript>
+    <section class="lab" id="orcamento" aria-labelledby="titulo-orcamento">
+      <header class="lab-header">
+        <p class="eyebrow">Specta</p>
+        <h2 id="titulo-orcamento">O que muda depois que um orçamento é emitido?</h2>
+        <p>A proposta original inclui duas cadeiras de R$ 320,00 para a sala. Simule a próxima versão com o preço atual do catálogo e compare com o que o cliente recebeu.</p>
+      </header>
+      <div class="lab-panel">
+        <fieldset id="controles-orcamento" disabled>
+          <legend>Editar a próxima versão</legend>
+          <div class="controls-grid">
+            <label for="preco-catalogo">Preço unitário no catálogo
+              <select id="preco-catalogo" name="preco-catalogo">
+                <option value="32000">R$ 320,00</option><option value="35050">R$ 350,50</option><option value="29000">R$ 290,00</option>
+              </select>
+            </label>
+            <label for="quantidade">Quantidade
+              <select id="quantidade" name="quantidade">
+                <option value="1">1 cadeira</option><option value="2" selected>2 cadeiras</option><option value="3">3 cadeiras</option><option value="4">4 cadeiras</option>
+              </select>
+            </label>
+            <label for="ambiente">Ambiente
+              <select id="ambiente" name="ambiente"><option>Sala</option><option>Escritório</option></select>
+            </label>
+          </div>
+        </fieldset>
+        <table class="comparison" id="comparacao">
+          <caption>Item <b>CAD-01</b> · Cadeira de jantar</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col">Proposta emitida</th><th scope="col">Próxima versão</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Ambiente</th><td>Sala</td><td data-value="room">Sala</td></tr>
+            <tr><th scope="row">Quantidade</th><td>2</td><td data-value="units">2</td></tr>
+            <tr><th scope="row">Preço por cadeira</th><td>R$ 320,00</td><td data-value="unitPrice">R$ 320,00</td></tr>
+            <tr class="comparison-total"><th scope="row">Total</th><td>R$ 640,00</td><td data-value="total">R$ 640,00</td></tr>
+          </tbody>
+        </table>
+        <output class="lab-result" id="resultado-orcamento" for="preco-catalogo quantidade ambiente" aria-live="polite">
+          <strong id="diferenca">Diferença de R$ 0,00</strong>
+          <span id="nota-orcamento">As duas versões têm os mesmos valores e o mesmo ambiente.</span>
+        </output>
+      </div>
+      <a class="return-link" href="./#specta">Conhecer a engenharia do Specta</a>
+    </section>
+    <section class="lab" id="reenvios" aria-labelledby="titulo-reenvios">
+      <header class="lab-header">
+        <p class="eyebrow">ForFlip Agents</p>
+        <h2 id="titulo-reenvios">Quando um reenvio vira outro lançamento?</h2>
+        <p>Uma nota já chegou à planilha de exemplo. Escolha o que chega em seguida e observe qual verificação decide se o agente deve criar uma linha.</p>
+      </header>
+      <div class="lab-panel">
+        <fieldset id="controles-reenvios" disabled>
+          <legend>Simular um envio</legend>
+          <p id="documento-base" class="field-note">Reenvios usam a última nota registrada, a NF 101 do emitente Oficina Demo.</p>
+          <div class="send-grid">
+            <button type="button" data-send="event">Repetir o evento</button>
+            <button type="button" data-send="file">Reenviar o arquivo</button>
+            <button type="button" data-send="photo">Enviar outra foto da nota</button>
+            <button type="button" data-send="new">Enviar nota inédita</button>
+          </div>
+        </fieldset>
+        <div class="totals" role="group" aria-label="Contagens da simulação">
+          <div><span id="recebidos">1</span>Envios recebidos</div>
+          <div><span id="registrados">1</span>Notas registradas</div>
+        </div>
+        <div class="lab-result" role="status" aria-live="polite" aria-atomic="true">
+          <strong id="decisao">NF 101 registrada</strong>
+          <span id="motivo">Primeiro envio desta nota. O agente abriu uma linha na planilha de exemplo.</span>
+        </div>
+        <div class="history-head"><h3>Últimos envios</h3><button type="button" class="restart" id="reiniciar" disabled>Reiniciar</button></div>
+        <ol class="history" id="historico" aria-label="Até cinco envios, do mais recente ao mais antigo">
+          <li><strong>NF 101</strong><span>Registrada · primeiro envio</span></li>
+        </ol>
+      </div>
+      <a class="return-link" href="./#agents">Conhecer a engenharia do ForFlip Agents</a>
+    </section>
+  </main>
+  <footer class="frame end"><span>Hudson Abrantes</span><a href="https://github.com/SrHud">Perfil no GitHub</a></footer>
+</body>
+</html>

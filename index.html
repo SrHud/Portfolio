@@ -30,7 +30,13 @@
         <p class="eyebrow intro-name">Hudson Abrantes</p>
         <h1 id="intro-titulo">Ideias que<br>ganham <em>forma.</em></h1>
       </div>
-      <p class="intro-copy">Desenvolvo aplicações web em TypeScript e automações em JavaScript. Aqui mostro como funcionam a captura de cenas 3D, o histórico de um orçamento e a leitura de uma nota fiscal enviada pelo WhatsApp.</p>
+      <div class="intro-copy">
+        <p>Desenvolvo aplicações web em TypeScript e automações em JavaScript. Explore como uma cena 3D vira uma apresentação, um orçamento preserva seus preços e uma nota fiscal chega à planilha.</p>
+        <div class="reading-links">
+          <a class="reading-primary" href="./resumo.html">Ler resumo técnico</a>
+          <a href="./demonstracoes.html">Experimentar demonstrações</a>
+        </div>
+      </div>
     </section>
     <section id="projetos" class="projects" aria-labelledby="projetos-titulo">
       <div class="section-heading">
@@ -136,6 +142,7 @@
           <p>Na importação local, o navegador abre o GLB e captura a vista. Isso dispensa o envio do modelo original para enquadrar a cena, mas exige selecionar o arquivo novamente em outra sessão. Na geração com IA, o servidor prepara as imagens com Sharp e envia as referências ao modelo escolhido por meio da fal.ai.</p>
           <h3>Um detalhe que virou teste</h3>
           <p>Depois de um giro com o mouse, os controles de órbita podem continuar movendo a câmera por inércia. Um teste usa uma câmera de perspectiva e os controles do Three.js para verificar que esse movimento residual não desloque uma vista restaurada.</p>
+          <aside class="case-proof" aria-label="Verificação da câmera"><strong>6 testes de câmera aprovados</strong><p>Um dos cenários restaura a vista, avança os controles por 20 quadros e reaplica o enquadramento cinco vezes. A posição e a orientação permanecem dentro da tolerância do teste.</p><small>Suíte de restauração de câmera · execução local em <time datetime="2026-12-01">1 de dezembro de 2026</time></small></aside>
         </div>
       </article>
       <article class="case" id="specta" tabindex="-1" aria-labelledby="titulo-specta">
@@ -160,6 +167,8 @@
           <p>O preço de catálogo pode mudar depois que o cliente recebe o orçamento. Na emissão, a aplicação salva os itens, as condições comerciais e os totais daquela versão. O comparador usa os valores históricos em centavos. Assim, é possível explicar uma diferença entre propostas mesmo depois de um reajuste no catálogo.</p>
           <h3>Como reconhecer o mesmo item entre versões</h3>
           <p>Se uma cadeira passar da sala para o escritório, a identidade do item permite reconhecer a mudança de ambiente. O comparador consegue apresentá-la como uma alteração da cadeira. A suíte com o módulo de testes do Node.js cobre essa transferência, o sinal da diferença ao inverter a ordem da comparação e a leitura de versões antigas.</p>
+          <aside class="case-proof" aria-label="Verificação dos orçamentos"><strong>11 testes de comparação aprovados</strong><p>Na transferência de uma cadeira entre ambientes, o comparador registrou uma alteração, zero inclusões e zero remoções. Outro teste confirmou que inverter as versões também inverte o sinal da diferença de valor.</p><small>Suíte do comparador de orçamentos · execução local em <time datetime="2026-12-01">1 de dezembro de 2026</time></small></aside>
+          <p class="case-demo"><a href="./demonstracoes.html#orcamento">Experimentar a comparação de orçamentos</a></p>
         </div>
       </article>
       <article class="case" id="agents" tabindex="-1" aria-labelledby="titulo-agents">
@@ -182,6 +191,7 @@
           <p>O agente tenta aproveitar o texto já presente no PDF. Quando precisa ler uma imagem, usa reconhecimento óptico de caracteres (OCR) do Cloud Vision. O Gemini organiza o texto em campos, e uma etapa de validação normaliza valores e itens. A integração com o Google Sheets grava uma linha de resumo e o detalhamento dos produtos.</p>
           <h3>Como distinguir um evento repetido de outra foto da nota</h3>
           <p>Um webhook pode entregar a mesma mensagem duas vezes. O núcleo compartilhado pelos agentes mantém em memória os identificadores de eventos recentes. Já o agente fiscal consulta no SQLite a assinatura do arquivo (hash) e a combinação de número da nota e CNPJ do emitente. Essa última comparação ajuda a reconhecer a mesma nota até quando a segunda foto é diferente da primeira.</p>
+          <p class="case-demo"><a href="./demonstracoes.html#reenvios">Simular o reenvio de uma nota fiscal</a></p>
         </div>
       </article>
       <article class="case" id="forflip-website" tabindex="-1" aria-labelledby="titulo-forflip-website">
