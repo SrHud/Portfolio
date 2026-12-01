@@ -6,7 +6,7 @@ Crio plataformas, automações e experiências 3D. Os projetos abaixo mostram co
 
 **[Explorar os projetos e as decisões de engenharia](https://srhud.github.io/Portfolio/)**
 
-[Ler o resumo técnico em uma página](https://srhud.github.io/Portfolio/resumo.html) · [Comparar versões de um orçamento](https://srhud.github.io/Portfolio/demonstracoes.html#orcamento) · [Simular reenvios de notas fiscais](https://srhud.github.io/Portfolio/demonstracoes.html#reenvios)
+[Ler o resumo técnico dos cinco projetos](https://srhud.github.io/Portfolio/resumo.html) · [Comparar versões de um orçamento](https://srhud.github.io/Portfolio/demonstracoes.html#orcamento) · [Simular reenvios de notas fiscais](https://srhud.github.io/Portfolio/demonstracoes.html#reenvios)
 
 | Projeto | Tecnologias centrais | Uma decisão de engenharia |
 | --- | --- | --- |
